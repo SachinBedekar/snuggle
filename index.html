@@ -43,7 +43,7 @@ section{padding:92px 0}
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Snuggle Pet Salon home"><img src="img/logo.jpg" alt="Snuggle"></a>
     <nav aria-label="Sections">
-      <a href="#services">Services</a><a href="#session">The session</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#find-us">Visit</a>
+      <a href="#services">Services</a><a href="#explorer">Nose to tail</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#find-us">Visit</a>
     </nav>
     <a class="btn" href="#book">Book an appointment</a>
   </div>
@@ -229,6 +229,74 @@ section{padding:92px 0}
             <li><b>Rabbits and small pets</b><span>Grooming for bunnies and other small companions.</span></li>
           </ul>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ex{position:relative;background:radial-gradient(40% 50% at 8% 12%,#FCE0E9 0%,transparent 70%),radial-gradient(44% 50% at 96% 88%,#D3F0EA 0%,transparent 70%),#fff;border-top:2px dashed var(--line);border-bottom:2px dashed var(--line)}
+.exgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:start}
+.exgrid>*{min-width:0}
+.exlab{font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chip{font:inherit;font-weight:700;font-size:.88rem;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:#fff;color:var(--ink);transition:all .15s}
+.chip:hover{border-color:var(--ink)}.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.stage{position:relative;border-radius:32px;background:radial-gradient(70% 70% at 50% 62%,#BFE6DD 0%,#DCF2EC 70%);border:2px solid var(--line);overflow:hidden}
+.stage svg{display:block;width:100%;height:auto}
+.stage .badge{position:absolute;left:16px;top:14px;background:var(--pink);font-family:var(--display);font-size:1.3rem;padding:2px 18px 5px;border-radius:26px 12px 24px 12px;transform:rotate(-3deg)}
+.stage .play{position:absolute;right:14px;top:14px;padding:11px 20px;font-size:.84rem}
+.hs{cursor:var(--cp)}.hs circle.d{fill:#fff;stroke:#17474B;stroke-width:2.5;transition:fill .2s}
+.hs text{font:800 12px Nunito,sans-serif;fill:#17474B;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.hs.on circle.d{fill:#F29DB6}.hs circle.r{fill:none;stroke:#F29DB6;stroke-width:3;opacity:0}
+.hs.on circle.r{animation:ping 1.4s ease-out infinite}
+@keyframes ping{0%{r:11px;opacity:.9}100%{r:28px;opacity:0}}
+#dogArt{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.fx{opacity:0;transition:opacity .4s}.fx.on{opacity:1}
+.fx.on .fb{animation:foamy 1.6s ease-in-out infinite alternate}.fx .fb:nth-child(2n){animation-delay:.4s}
+@keyframes foamy{to{transform:translateY(-5px)}}
+.tailp{transition:stroke .5s}
+.parts{list-style:none;margin:0 0 16px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.parts button{width:100%;display:flex;align-items:center;gap:10px;font:inherit;font-weight:700;font-size:.9rem;text-align:left;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:999px;padding:6px 14px 6px 6px;transition:all .15s}
+.parts button b{flex:0 0 30px;height:30px;border-radius:50%;background:var(--sage);display:grid;place-items:center;font-size:.8rem}
+.parts button:hover{border-color:var(--ink)}
+.parts button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}.parts button[aria-pressed=true] b{background:var(--pink);color:var(--ink)}
+.pcard{background:var(--blush);border-radius:30px 22px 28px 20px;padding:22px 24px;margin-bottom:16px;min-height:190px}
+.pcard h3{font-size:2rem;margin-bottom:6px}.pcard p{color:var(--ink)}
+.pcard .bn{margin-top:12px;padding-top:12px;border-top:2px dashed #F3BFCD;font-size:.93rem}
+.pcard .bn b{font-family:var(--display);font-weight:400;font-size:1.2rem;display:block}
+.bsum{background:var(--ink);color:#C9DEDA;border-radius:26px;padding:22px 24px}
+.bsum h3{color:#fff;font-size:1.9rem;margin-bottom:10px}
+.bsum dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:.92rem}
+.bsum dt{font-size:.68rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#8FC5BC;padding-top:3px}.bsum dd{margin:0;color:#fff;font-weight:600}
+.bsum small{display:block;margin-top:12px;font-size:.8rem;color:#8FB5AE}
+.bsum .btn{width:100%;margin-top:14px;background:#fff;color:var(--ink);border-color:#fff}
+@media(max-width:900px){.exgrid{grid-template-columns:1fr;gap:26px}.pcard{min-height:0}}
+@media(max-width:520px){.stage .play{position:static;width:calc(100% - 24px);margin:0 12px 12px}.parts button{font-size:.82rem}}
+</style>
+<section class="ex" id="explorer">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">Nose to tail</p><h2>See the full groom on <em class="u">your</em> breed</h2></div>
+      <p>Choose a size and a breed, then tap each numbered spot to see exactly what the groomer does there. Press play to watch the whole session in order.</p>
+    </div>
+    <div class="exgrid">
+      <div>
+        <p class="exlab">Size</p>
+        <div class="chips" id="exSizes"></div>
+        <p class="exlab">Breed</p>
+        <div class="chips" id="exBreeds"></div>
+        <div class="stage">
+          <span class="badge" id="exBadge"></span>
+          <svg id="dogStage" viewBox="30 60 470 300" role="img" aria-label="Illustration of the selected dog breed with numbered grooming spots"></svg>
+          <button class="btn play" type="button" id="exPlay">Play the full groom</button>
+        </div>
+      </div>
+      <div>
+        <p class="exlab">What we do, part by part</p>
+        <ol class="parts" id="exParts"></ol>
+        <div class="pcard" id="exCard" aria-live="polite"></div>
+        <div class="bsum" id="exSum"></div>
       </div>
     </div>
   </div>
@@ -559,6 +627,7 @@ footer b{font-family:var(--display);font-weight:500;font-size:1.6rem;color:#fff}
         <h3>Address</h3>
         <p>Snuggle Pet Grooming Salon<br>Shop No 11, Apple Regency, Sinhgad Road, opp. Nanded, Nanded Fata, Pune, Maharashtra 411068</p>
         <a class="btn ghost" style="margin-top:20px" href="https://maps.app.goo.gl/s1GJKotkAUafaSmy9" target="_blank" rel="noopener">Get directions</a>
+        <div id="mapBox"></div>
       </div>
       <div>
         <h3>Opening hours</h3>
@@ -629,6 +698,9 @@ a,button,label,summary,.opt input,[data-tilt],.cf a{cursor:var(--cp)}
 .bar a svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .bar a.main{color:var(--ink)}.bar a.main span{width:50px;height:50px;margin-top:-26px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;border:4px solid #fff;box-shadow:0 8px 18px -8px rgba(23,71,75,.7)}
 @media(max-width:860px){.faq .cols{grid-template-columns:1fr}.help{position:static}.wa{bottom:86px;right:14px;width:50px;height:50px}footer{padding-bottom:110px}}
+#mapBox iframe{width:100%;height:240px;border:2px solid var(--line);border-radius:22px;margin-top:18px;display:block}
+#services{background:radial-gradient(36% 30% at 100% 6%,#FCE4EC 0%,transparent 70%),radial-gradient(34% 26% at 0% 60%,#DFF3EE 0%,transparent 70%)}
+.cat img{box-shadow:0 30px 50px -30px rgba(23,71,75,.55)}
 /* Responsive layer */
 body{overflow-x:clip}
 .book .grid>*,.story>*,.why .wrap>*,.scrub .wrap>*,.hero .top>*,.cat>*{min-width:0}
@@ -790,12 +862,117 @@ footer b{font-weight:400;font-size:2rem}
     addEventListener('resize',function(){if(!touched)foam()});foam();
   })();
 
+
+  // Nose to tail grooming explorer
+  (function(){
+    var G=330,INK='#2A2320',SC={S:.78,M:.9,L:1},SZ={S:'Small',M:'Medium',L:'Large'};
+    var BREEDS=[
+      {id:'shihtzu',name:'Shih Tzu',size:'S',coat:'long',ear:'drop',tail:'curl',sn:0,c:'#F3ECE1',c2:'#C9A36B',leg:.5},
+      {id:'pom',name:'Pomeranian',size:'S',coat:'fluffy',ear:'point',tail:'curl',sn:1,c:'#E8A254',c2:'#C97F33',leg:.5,mane:1},
+      {id:'pug',name:'Pug',size:'S',coat:'short',ear:'drop',tail:'curl',sn:0,c:'#E2C08F',c2:'#3A302B',leg:.55,face:'#3A302B'},
+      {id:'indie',name:'Indie',size:'M',coat:'short',ear:'point',tail:'thin',sn:2,c:'#CF9F6A',c2:'#B07F4A',leg:1},
+      {id:'chow',name:'Chow Chow',size:'M',coat:'fluffy',ear:'point',tail:'curl',sn:1,c:'#CC7E42',c2:'#A9612C',leg:.7,mane:1,big:1},
+      {id:'lab',name:'Labrador',size:'L',coat:'short',ear:'flop',tail:'thin',sn:2,c:'#E6C987',c2:'#CDAA62',leg:.95},
+      {id:'golden',name:'Golden Retriever',size:'L',coat:'feather',ear:'flop',tail:'plume',sn:2,c:'#DDA24F',c2:'#BF8433',leg:.95},
+      {id:'husky',name:'Siberian Husky',size:'L',coat:'double',ear:'point',tail:'curl',sn:2,c:'#8C97A4',c2:'#6C7784',leg:.95,face:'#F5F7F8',white:1},
+      {id:'rott',name:'Rottweiler',size:'L',coat:'short',ear:'flop',tail:'stub',sn:2,c:'#332C28',c2:'#4A3F39',leg:.95,face:'#B8743C',tan:'#B8743C'}];
+    var PARTS=[
+      {k:'coat',n:'Coat',t:'Bath, dry and brush out',d:'A warm bath with a gentle shampoo, a careful blow dry and a full brush out. Then the haircut, trim, de-shedding or de-matting the coat calls for.'},
+      {k:'skin',n:'Skin',t:'Skin check and therapy',d:'The skin is looked over during the bath. An Ayurvedic herbal mask or an oil massage can be added for skin health and relaxation.'},
+      {k:'ears',n:'Ears',t:'Ear cleaning',d:'Ears are cleaned gently to help prevent infections. Pets who dislike the dryer get soft ear muffs while drying.'},
+      {k:'eyes',n:'Eyes and face',t:'Eyes and face',d:'The eye area is cleaned and the face is tidied with care, working slowly around the eyes and nose.'},
+      {k:'teeth',n:'Teeth',t:'Dental hygiene',d:'Teeth are cleaned for a fresher mouth as part of the groom.'},
+      {k:'paws',n:'Paws and nails',t:'Paw care and nail trim',d:'Nails are trimmed and the paws cleaned. It prevents scratches and snagging and supports healthy posture.'},
+      {k:'tail',n:'Tail',t:'Tail tidy and colour',d:'The tail is brushed out and shaped. On request it gets Snuggle\'s signature tail colouring with safe, non-toxic dye.'},
+      {k:'finish',n:'Finishing touch',t:'The finishing touch',d:'A final comb through and tidy. Colour highlights or a pet tattoo can be added to complete the look.'}];
+    function grp(b){return b.coat==='long'?'long':b.coat==='short'?'short':'double'}
+    function note(k,b){var g=grp(b),flat=b.sn===0;
+      if(k==='coat')return g==='long'?'Long coats tangle quickly. A regular haircut and brushing between visits keep mats away.':g==='double'?'Double coats are de-shed, not shaved. The undercoat is blown out and brushed so the coat can do its job.':'Short coats rarely need a haircut. A bath and a de-shedding brush out keep them glossy.';
+      if(k==='skin')return g==='short'?'A short coat makes the skin easy to check. An oil massage suits dry skin.':g==='long'?'Mats can hide irritation, so the skin is checked once the coat is brushed through.':'A thick coat hides the skin, so it is checked while the coat is blown out.';
+      if(k==='ears')return b.ear==='point'?'Upright ears get good airflow, so a gentle clean is usually enough.':'Hanging ears hold moisture, so they are dried and checked with extra care.';
+      if(k==='eyes')return flat?'Flat-faced breeds need their facial folds and tear marks cleaned gently.':g==='long'?'Hair is kept out of the eyes with a neat trim or a top knot.':'A soft wipe around the eyes keeps the face fresh.';
+      if(k==='teeth')return b.size==='S'?'Small breeds build up tartar faster, so regular dental care matters.':'Regular cleaning keeps breath fresh between vet dental checks.';
+      if(k==='paws')return g==='short'?'Indoor floors do not wear nails down, so a regular trim keeps walking comfortable.':'Hair between the paw pads is trimmed so it does not collect dirt.';
+      if(k==='tail')return b.tail==='curl'?'A curled tail is brushed through to the base so no tangles hide underneath.':b.tail==='plume'?'The tail feathering is combed out and neatened.':'A quick brush is all it needs.';
+      return b.c==='#332C28'?'Colour shows best on light coats, so a dark coat is finished with a glossy brush out instead.':'Light coats take colour highlights beautifully.'}
+    var RH={long:'Every 4 to 6 weeks',double:'Every 6 to 8 weeks, more often in shedding season',short:'Every 8 to 12 weeks'};
+    var CT={long:'Long, growing coat',fluffy:'Thick double coat',double:'Double coat',feather:'Feathered double coat',short:'Short coat'};
+    var REC={long:[['svc-bath','Signature spa bath'],['svc-cut','Haircut and styling'],['svc-mat','De-matting'],['svc-ear','Eye and ear cleaning']],
+      double:[['svc-bath','Signature spa bath'],['svc-shed','De-shedding'],['svc-nail','Nail trimming and paw care'],['svc-ear','Eye and ear cleaning']],
+      short:[['svc-bath','Signature spa bath'],['svc-shed','De-shedding'],['svc-nail','Nail trimming and paw care']]};
+    var E=function(id){return document.getElementById(id)},stage=E('dogStage'),cur=BREEDS[0],part=0,size='all',timer=null;
+
+    function art(b){var L=100*b.leg,rx=b.size==='S'?86:100,ry=48,bx=250,by=G-L-34,hx=bx+rx+18,hy=by-66,hr=b.size==='S'?40:42,sl=[16,30,44][b.sn],o='',g=grp(b);
+      function leg(x,f){var h=G-(by+8);return '<rect x="'+x+'" y="'+(by+8)+'" width="28" height="'+h+'" rx="13" fill="'+f+'"/>'+(b.tan&&f===b.c?'<rect x="'+x+'" y="'+(G-h*.45)+'" width="28" height="'+(h*.45)+'" rx="13" fill="'+b.tan+'"/>':'')}
+      var far=b.c2,ax=bx-rx+10,ay=by-12,tw=(b.coat==='fluffy'||b.coat==='double')?30:b.tail==='plume'?24:b.tail==='stub'?16:13;
+      var tp=b.tail==='curl'?'M'+ax+' '+ay+' c-34 -14 -40 -70 4 -74 c30 -2 34 34 6 36':b.tail==='stub'?'M'+ax+' '+ay+' l-16 -10':'M'+ax+' '+ay+' q-34 -6 -46 -48';
+      o+=leg(bx-rx+44,far)+leg(bx+rx-56,far);
+      o+='<path class="tailp" d="'+tp+'" fill="none" stroke="'+b.c+'" stroke-width="'+tw+'" stroke-linecap="round"/>';
+      o+=leg(bx-rx+22,b.c)+leg(bx+rx-34,b.c);
+      o+='<ellipse cx="'+bx+'" cy="'+by+'" rx="'+rx+'" ry="'+ry+'" fill="'+b.c+'"/>';
+      if(g==='double'){var N=b.coat==='feather'?9:22,r=b.big?20:b.coat==='fluffy'?16:b.coat==='feather'?13:10;
+        for(var i=0;i<N;i++){var a=b.coat==='feather'?(.15+i/(N-1)*.7)*Math.PI:i/N*6.283;o+='<circle cx="'+(bx+rx*Math.cos(a)).toFixed(1)+'" cy="'+(by+ry*Math.sin(a)).toFixed(1)+'" r="'+r+'" fill="'+b.c+'"/>'}}
+      o+='<ellipse cx="'+bx+'" cy="'+(by+ry*.45)+'" rx="'+(rx-10)+'" ry="'+(ry*.5)+'" fill="'+b.c2+'" opacity="'+(g==='long'?0:.28)+'"/>';
+      if(b.white)o+='<ellipse cx="'+(bx+14)+'" cy="'+(by+26)+'" rx="'+(rx-22)+'" ry="22" fill="#F5F7F8"/>';
+      if(g==='long'){o+='<rect x="'+(bx-rx+2)+'" y="'+(by-10)+'" width="'+(rx*2-4)+'" height="'+(G-by-2)+'" rx="34" fill="'+b.c+'"/>';
+        for(var j=0;j<9;j++)o+='<circle cx="'+(bx-rx+14+j*(rx*2-28)/8).toFixed(1)+'" cy="'+(G-12)+'" r="12" fill="'+b.c+'"/>'}
+      o+='<ellipse cx="'+(bx+rx-20)+'" cy="'+(G-5)+'" rx="19" ry="9" fill="'+(b.tan||b.c)+'"/><ellipse cx="'+(bx-rx+36)+'" cy="'+(G-5)+'" rx="19" ry="9" fill="'+(b.tan||b.c)+'"/>';
+      o+='<path d="M'+(bx+rx-38)+' '+(by-12)+' L'+(hx-8)+' '+(hy+18)+'" stroke="'+b.c+'" stroke-width="62" stroke-linecap="round"/>';
+      if(b.mane)for(var m=0;m<16;m++){var am=m/16*6.283;o+='<circle cx="'+(hx-6+(hr+6)*Math.cos(am)).toFixed(1)+'" cy="'+(hy+6+(hr+6)*Math.sin(am)).toFixed(1)+'" r="'+(b.big?19:15)+'" fill="'+b.c+'"/>'}
+      if(b.ear==='point')o+='<path d="M'+(hx-32)+' '+(hy-20)+' L'+(hx-16)+' '+(hy-68)+' L'+(hx+6)+' '+(hy-30)+'Z" fill="'+b.c2+'" stroke="'+b.c2+'" stroke-width="8" stroke-linejoin="round"/>';
+      o+='<circle cx="'+hx+'" cy="'+hy+'" r="'+hr+'" fill="'+b.c+'"/>';
+      if(b.white)o+='<path d="M'+(hx+4)+' '+(hy-hr+10)+' q30 20 34 46 q-20 26 -52 22 q-10 -40 18 -68z" fill="#F5F7F8"/>';
+      o+='<rect x="'+(hx+14)+'" y="'+(hy-2)+'" width="'+(sl+20)+'" height="32" rx="15" fill="'+(b.face||b.c)+'"/>';
+      if(g==='long')for(var q=0;q<5;q++)o+='<circle cx="'+(hx+16+q*9)+'" cy="'+(hy+30+(q%2)*5)+'" r="11" fill="'+b.c+'"/>';
+      var nx=hx+14+sl+16;o+='<circle cx="'+nx+'" cy="'+(hy+7)+'" r="7.5" fill="'+INK+'"/>';
+      o+='<circle cx="'+(hx+12)+'" cy="'+(hy-10)+'" r="5.5" fill="'+INK+'"/><circle cx="'+(hx+13.5)+'" cy="'+(hy-12)+'" r="1.8" fill="#fff"/>';
+      if(b.ear==='flop')o+='<ellipse cx="'+(hx-18)+'" cy="'+(hy+8)+'" rx="16" ry="35" transform="rotate(12 '+(hx-18)+' '+(hy+8)+')" fill="'+b.c2+'"/>';
+      if(b.ear==='drop')o+='<ellipse cx="'+(hx-20)+'" cy="'+(hy+(g==='long'?16:0))+'" rx="'+(g==='long'?17:14)+'" ry="'+(g==='long'?40:22)+'" transform="rotate(14 '+(hx-20)+' '+hy+')" fill="'+b.c2+'"/>';
+      var bw=function(x,y,sc){return '<g transform="translate('+x+' '+y+') scale('+sc+')"><path d="M0 0 L-16 -11 L-16 11Z M0 0 L16 -11 L16 11Z" fill="#F29DB6"/><circle r="5" fill="#EE8FAB"/></g>'};
+      if(g==='long')o+='<circle cx="'+(hx-2)+'" cy="'+(hy-hr-6)+'" r="12" fill="'+b.c+'"/>'+bw(hx-2,hy-hr+4,.8);
+      var foam='';for(var f=0;f<9;f++)foam+='<circle class="fb" cx="'+(bx-rx+24+f*(rx*2-48)/8).toFixed(1)+'" cy="'+(by-ry-2+(f%2)*9)+'" r="'+(11+(f%3)*4)+'" fill="#fff" stroke="#BFE3DC" stroke-width="2"/>';
+      o+='<g class="fx" data-fx="coat">'+foam+'</g><g class="fx" data-fx="finish">'+bw(bx+rx-30,by-34,1.15)+'</g>';
+      o+='<g class="fx" data-fx="teeth"><path d="M'+(nx+16)+' '+(hy+22)+' l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z" fill="#F8DF86" stroke="#E9B429" stroke-width="1.5"/></g>';
+      var ty=b.tail==='curl'?ay-62:b.tail==='stub'?ay-8:ay-40,tx=b.tail==='curl'?ax-26:b.tail==='stub'?ax-14:ax-38;
+      return {svg:o,hs:{coat:[bx-10,by-ry-2],skin:[bx+6,by+ry-10],ears:[hx-20,b.ear==='point'?hy-46:hy+6],eyes:[hx+12,hy-30],teeth:[hx+26+sl*.5,hy+30],paws:[bx+rx-20,G-8],tail:[tx,ty],finish:[bx+rx-2,by+14]},top:hy-hr-(b.ear==='point'?26:b.mane?20:4)}}
+
+    function render(){var b=cur,s=SC[b.size],a=art(b),cx=255,hs='';
+      PARTS.forEach(function(p,i){var q=a.hs[p.k],x=cx+(q[0]-cx)*s,y=G+(q[1]-G)*s;
+        hs+='<g class="hs'+(i===part?' on':'')+'" data-i="'+i+'" transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+')"><circle class="r" r="11"/><circle class="d" r="11"/><text>'+(i+1)+'</text></g>'});
+      var topY=G+(a.top-G)*s;stage.innerHTML='<path d="M62 '+G+'V'+topY.toFixed(1)+'M54 '+topY.toFixed(1)+'h120" fill="none" stroke="#17474B" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round" opacity=".45"/><path d="M56 '+G+'h12" stroke="#17474B" stroke-width="2" opacity=".45"/><ellipse cx="255" cy="'+(G+6)+'" rx="'+(170*s)+'" ry="'+(13*s)+'" fill="#A9D6CC"/><path d="M20 '+(G+8)+'H500" stroke="#8FC5BC" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>'+
+        '<g id="dogArt" transform="translate('+cx+' '+G+') scale('+s+') translate('+(-cx)+' '+(-G)+')">'+a.svg+'</g>'+hs;
+      E('exBadge').textContent=SZ[b.size]+' breed';fx();card();sum()}
+    function fx(){var k=PARTS[part].k;Array.prototype.forEach.call(stage.querySelectorAll('.fx'),function(g){g.classList.toggle('on',g.getAttribute('data-fx')===k)});
+      var t=stage.querySelector('.tailp');if(t)t.setAttribute('stroke',k==='tail'?'#F29DB6':cur.c);
+      Array.prototype.forEach.call(stage.querySelectorAll('.hs'),function(g){g.classList.toggle('on',+g.getAttribute('data-i')===part)});
+      Array.prototype.forEach.call(E('exParts').querySelectorAll('button'),function(x,i){x.setAttribute('aria-pressed',i===part)})}
+    function card(){var p=PARTS[part];E('exCard').innerHTML='<h3>'+(part+1)+'. '+p.t+'</h3><p>'+p.d+'</p><p class="bn"><b>For a '+cur.name+'</b>'+note(p.k,cur)+'</p>'}
+    function sum(){var g=grp(cur);E('exSum').innerHTML='<h3>'+cur.name+' at a glance</h3><dl><dt>Size</dt><dd>'+SZ[cur.size]+'</dd><dt>Coat</dt><dd>'+CT[cur.coat]+'</dd><dt>Groom</dt><dd>'+RH[g]+'</dd><dt>Suggested</dt><dd>'+REC[g].map(function(r){return r[1]}).join(', ')+'</dd></dl><small>Typical guidance only. Your groomer will advise for your pet.</small><button class="btn" type="button" id="exBook">Book this groom</button>';
+      E('exBook').addEventListener('click',function(){var f=E('bookForm');E('pet-dog').checked=true;E('size-'+cur.size.toLowerCase()).checked=true;E('f-breed').value=cur.name;
+        Array.prototype.forEach.call(f.querySelectorAll('input[name=svc]'),function(c){c.checked=false});REC[g].forEach(function(r){var c=E(r[0]);if(c)c.checked=true});
+        f.dispatchEvent(new Event('change',{bubbles:true}));E('book').scrollIntoView({behavior:calm?'auto':'smooth'})})}
+    function pick(i,keep){part=i;fx();card();if(!keep)stop()}
+    function stop(){if(timer){clearInterval(timer);timer=null;E('exPlay').textContent='Play the full groom'}}
+    function chips(){E('exSizes').innerHTML=[['all','All sizes'],['S','Small'],['M','Medium'],['L','Large']].map(function(z){return '<button type="button" class="chip" data-z="'+z[0]+'" aria-pressed="'+(size===z[0])+'">'+z[1]+'</button>'}).join('');
+      E('exBreeds').innerHTML=BREEDS.filter(function(b){return size==='all'||b.size===size}).map(function(b){return '<button type="button" class="chip" data-b="'+b.id+'" aria-pressed="'+(b===cur)+'">'+b.name+'</button>'}).join('')}
+    E('exSizes').addEventListener('click',function(e){var z=e.target.getAttribute&&e.target.getAttribute('data-z');if(!z)return;size=z;if(z!=='all'&&cur.size!==z)cur=BREEDS.filter(function(b){return b.size===z})[0];chips();render()});
+    E('exBreeds').addEventListener('click',function(e){var id=e.target.getAttribute&&e.target.getAttribute('data-b');if(!id)return;cur=BREEDS.filter(function(b){return b.id===id})[0];chips();render()});
+    E('exParts').innerHTML=PARTS.map(function(p,i){return '<li><button type="button" data-i="'+i+'" aria-pressed="'+(i===0)+'"><b>'+(i+1)+'</b>'+p.n+'</button></li>'}).join('');
+    E('exParts').addEventListener('click',function(e){var b=e.target.closest('button');if(b)pick(+b.getAttribute('data-i'))});
+    stage.addEventListener('click',function(e){var g=e.target.closest('.hs');if(g)pick(+g.getAttribute('data-i'))});
+    E('exPlay').addEventListener('click',function(){if(timer){stop();return}pick(0,true);this.textContent='Pause';timer=setInterval(function(){if(part>=PARTS.length-1){stop();return}pick(part+1,true)},2600)});
+    chips();render();
+  })();
+
+  // Live map on the hosted site
+  (function(){var m=document.getElementById('mapBox');if(m&&/github\.io$/.test(location.hostname)){m.innerHTML='<iframe title="Map showing Snuggle Pet Grooming Salon" loading="lazy" src="https://www.google.com/maps?q=Snuggle+-+Pet+Grooming+Salon+Services,+Sinhgad+Road,+Pune&output=embed"></iframe>'}})();
+
   // Count up and scroll reveals
   if(!calm){
     Array.prototype.forEach.call(document.querySelectorAll('[data-count]'),function(el){var to=+el.getAttribute('data-count'),dec=+(el.getAttribute('data-dec')||0),t0=null;
       function st(t){if(!t0)t0=t;var k=Math.min((t-t0)/1400,1),e=1-Math.pow(1-k,3);el.textContent=(to*e).toFixed(dec);if(k<1)requestAnimationFrame(st)}requestAnimationFrame(st)});
     if(window.IntersectionObserver){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
-      Array.prototype.forEach.call(document.querySelectorAll('.head,.cat,.panel,.sum,.q,.find .grid>div,.scrub .tub,.faq details,.help'),function(el,i){
+      Array.prototype.forEach.call(document.querySelectorAll('.head,.cat,.panel,.sum,.q,.find .grid>div,.scrub .tub,.faq details,.help,.exgrid>div'),function(el,i){
         if(el.getBoundingClientRect().top>innerHeight){el.classList.add('rv');if(el.matches('.sess li'))el.style.transitionDelay=(i%5*90)+'ms';io.observe(el)}})}
   }
 })();
