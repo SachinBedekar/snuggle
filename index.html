@@ -133,11 +133,11 @@ b.addEventListener('click',function(){set(!m.classList.contains('open'))});m.add
 @media(max-width:860px){.facts div:nth-child(n+3){border-top:2px dashed var(--line)}.note{left:-20px}}
 </style>
 <section class="hero" id="top">
-  <canvas id="bubbles" aria-hidden="true"></canvas><span id="bubLabel" aria-hidden="true"></span>
+  
   <div class="wrap top">
     <div>
       <p class="eyebrow">Pet grooming salon · Sinhgad Road, Pune</p>
-      <h1 id="heroH">Grooming done with patience, and a great deal of <em class="u">care</em>.</h1>
+      <h1 id="heroH">Grooming with patience and <em class="u">care</em>.</h1>
       <p class="lede">Snuggle is a professional grooming salon for dogs, cats and small pets. Warm baths, precise cuts, skin therapies and safe colour, at a pace your pet is comfortable with.</p>
       <div class="cta">
         <a class="btn" href="book.html">Book an appointment</a>
@@ -567,7 +567,6 @@ input[type=text],input[type=tel],textarea{border-width:2px;border-radius:14px}
 .hours td{border-bottom:2px dashed var(--line)}
 footer b{font-weight:400;font-size:2rem}
 </style>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 (function(){
   var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -579,7 +578,7 @@ footer b{font-weight:400;font-size:2rem}
 
   }catch(e){}
   try{
-  // 3D bubbles, six of them carrying salon photos
+  // s, six of them carrying salon photos
   (function(){var cv=document.getElementById('bubbles'),lab=document.getElementById('bubLabel');if(!window.THREE)return;try{
     var R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});R.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
     var S=new THREE.Scene(),C=new THREE.PerspectiveCamera(45,1,.1,100);C.position.z=10;
@@ -864,7 +863,7 @@ footer b{font-weight:400;font-size:2rem}
 (function(){
   var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
   var H=document.getElementById('heroH'),D=document.getElementById('hdots').children,i=0,t=null;
-  var S=['Grooming done with patience, and a great deal of <em class="u">care</em>.','A little grooming, a lot of <em class="u">love</em>.','Fresh bath. Fresh trim. Fresh <em class="u">attitude</em>.'];
+  var S=['Grooming with patience and <em class="u">care</em>.','A little grooming, a lot of <em class="u">love</em>.','Fresh bath. Fresh trim. Fresh <em class="u">attitude</em>.'];
   function show(n){i=(n+S.length)%S.length;H.classList.add('out');setTimeout(function(){H.innerHTML=S[i];H.classList.remove('out')},calm?0:420);for(var k=0;k<D.length;k++)D[k].setAttribute('aria-pressed',k===i)}
   function auto(){clearInterval(t);if(!calm)t=setInterval(function(){show(i+1)},5200)}
   Array.prototype.forEach.call(D,function(b,k){b.addEventListener('click',function(){show(k);auto()})});auto();
@@ -874,6 +873,44 @@ footer b{font-weight:400;font-size:2rem}
     Array.prototype.forEach.call(els,function(e){io.observe(e)})}
 })();
 </script>
+<style id="type-scale">
+/* One type scale for the whole site */
+:root{--h1:clamp(2.2rem,4.2vw,3.4rem);--h2:clamp(1.75rem,2.9vw,2.4rem);--h3:1.45rem;--h4:1.2rem}
+body{font-size:16px}
+body .hero h1,body .phero h1,body .phead h1{font-size:var(--h1);line-height:1.04}
+body h2{font-size:var(--h2);line-height:1.08}
+body h3,body legend,body .cat h3,body .sig h3,body .next3 h3,body .pcard h3,body .bsum h3,body .svcgrid h3,body .why4 h3,body .tl h3,body .sum h3,body .help h3,body .info3 h3,body .rel h3,body .coat h3,body .col3 h3,body .duo h3,body .stairs h3,body .flow h3,body .find h3,body .steps h3{font-size:var(--h3);line-height:1.12}
+body .items b,body .faq summary,body .checks b,body .coat b,body .pcard .bn b,body .circ figcaption,body .dye .nm,body .pol figcaption{font-size:var(--h4)}
+body .eyebrow,body .stage .badge{font-size:1.05rem}
+body .hero .lede,body .phero .lede,body .phead .lede{font-size:1.05rem}
+body .q{font-size:1.3rem}
+body .facts b{font-size:1.9rem}
+body .cnt b{font-size:clamp(2.2rem,3.6vw,3rem)}
+body .score{font-size:clamp(3.2rem,6vw,4.4rem)}
+body .callout .num{font-size:clamp(2.2rem,4.6vw,3.4rem)}
+body .kin div{font-size:clamp(2.4rem,5.4vw,4.4rem)}
+body .pq blockquote{font-size:clamp(1.9rem,3.6vw,2.8rem)}
+body .glass b{font-size:1.6rem}body .note,body .arch span{font-size:1.2rem}
+body .meter b{font-size:2.2rem}
+body .mmenu a.big{font-size:1.6rem}
+body footer b{font-size:1.5rem}
+body .days b{font-size:1.35rem}
+body .face b{font-size:3rem}
+</style>
+<style id="hero-calm">
+/* Calmer, shorter first banner without the bubbles */
+body .hero{padding-top:52px}
+body .hero .top{gap:56px}
+body #heroH{min-height:2.2em}
+body .pics{padding:10px 30px 44px 54px;max-width:440px;margin-left:auto;width:100%}
+body .stack .a{aspect-ratio:1/1;border-radius:28px}
+body .stack .b{border-radius:22px;width:42%;left:-54px;bottom:-40px;border:6px solid #fff}
+body .glass{right:auto;left:-44px;top:-16px;transform:translateZ(130px) rotate(-4deg)}
+body .note{left:auto;right:-26px;bottom:-22px}
+body .facts{margin-top:46px}
+body .facts div{padding-top:20px;padding-bottom:22px}
+@media(max-width:860px){body .hero{padding-top:34px}body .pics{margin:0 auto;padding:6px 22px 40px 44px;max-width:360px}body .stack .b{left:-40px}body .glass{left:-34px;right:auto}body .note{right:-10px}body .facts{margin-top:34px}}
+</style>
 <script src="assets/touchfx.js"></script>
 </body>
 </html>

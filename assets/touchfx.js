@@ -11,7 +11,7 @@
     el.addEventListener('pointerleave',function(){['--tx','--ty','--go'].forEach(function(k){el.style.removeProperty(k)})})});
   if(coarse){
     var T=document.querySelectorAll('[data-tilt]'),tk=false;
-    var upd=function(){tk=false;var vh=window.innerHeight;for(var i=0;i<T.length;i++){var el=T[i],r=el.getBoundingClientRect();if(r.bottom<-40||r.top>vh+40)continue;
+    var st=document.getElementById('stack');var upd=function(){tk=false;var vh=window.innerHeight;if(st){var sr=st.getBoundingClientRect(),sp=Math.max(-1,Math.min(1,((sr.top+sr.height/2)/vh-.5)*2));st.style.setProperty('--ry',(-9+sp*12)+'deg');st.style.setProperty('--rx',(2-sp*7)+'deg')}for(var i=0;i<T.length;i++){var el=T[i],r=el.getBoundingClientRect();if(r.bottom<-40||r.top>vh+40)continue;
       var p=Math.max(-1,Math.min(1,((r.top+r.height/2)/vh-.5)*2));
       el.style.setProperty('--tx',(p*10)+'deg');el.style.setProperty('--ty',(Math.sin(p*3.1416)*-8)+'deg');
       el.style.setProperty('--gx',(50+p*35)+'%');el.style.setProperty('--gy',(50-p*45)+'%');el.style.setProperty('--go',String(Math.max(0,.75-Math.abs(p)*.9)))}};
