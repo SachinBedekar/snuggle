@@ -1,5 +1,7 @@
-# TWC Theme v2 preview
+# Snuggle Pet Salon website preview
 
-Static preview of thewhitechalkmedia.com rendered with TWC Theme v3.12 and the live site content (captured 5 Dec 2026 from WordPress Live Preview). Not the live website: pages are noindexed, forms are switched off and analytics are not loaded. Images, styles and scripts load from the live site.
+Static preview of the Snuggle Pet Salon (Pune) website with a grooming appointment request form. Not a live website: pages are noindexed.
 
 Preview: https://sachinbedekar.github.io/TWC-Preview/
+
+The earlier TWC website preview is in the git history at commit 894a15d.
