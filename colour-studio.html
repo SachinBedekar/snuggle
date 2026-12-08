@@ -99,7 +99,7 @@ b.addEventListener('click',function(){set(!m.classList.contains('open'))});m.add
   <aside class="tools">
     <span class="fl">1. Choose a pet</span>
     <div class="pets" id="pets">
-      <button type="button" data-src="img/whitedog.jpg" aria-label="White dog" aria-pressed="true"><img src="img/whitedog.jpg" alt=""></button>
+      <button type="button" data-src="img/whitedog.jpg" aria-label="White Maltese" aria-pressed="true"><img src="img/whitedog.jpg" alt=""></button>
       <button type="button" data-src="img/bowtzu.jpg" aria-label="Shih Tzu with a bow" aria-pressed="false"><img src="img/bowtzu.jpg" alt=""></button>
       <button type="button" data-src="img/catmassage.jpg" aria-label="White cat" aria-pressed="false"><img src="img/catmassage.jpg" alt=""></button>
       <label class="btn ghost" for="up">Use my photo</label><input type="file" id="up" accept="image/*" hidden>
@@ -125,7 +125,7 @@ b.addEventListener('click',function(){set(!m.classList.contains('open'))});m.add
   function bw(){return +$('bs').value/100*W}
   function link(){var n=Object.keys(used);$('wac').href='https://wa.me/919112319116?text='+encodeURIComponent('Hello Snuggle, I tried the colour studio on your website and would like to book pet hair colour'+(n.length?' in '+n.join(' and ').toLowerCase():'')+'. Please suggest a slot and share the price. Thank you.')}
   function load(src,isDemo){clearInterval(demo);var im=new Image();im.onload=function(){base=im;W=Math.min(1000,Math.max(im.naturalWidth,700));H=Math.round(W*im.naturalHeight/im.naturalWidth);cv.width=paint.width=W;cv.height=paint.height=H;undo=[];used={};draw();link();if(isDemo)runDemo()};im.src=src}
-  function runDemo(){var P=[[[.20,.06],[.25,.13],[.30,.19],[.35,.215]],[[.95,.05],[.90,.11],[.84,.17],[.78,.20]]],pts=[];
+  function runDemo(){var P=[[[.22,.34],[.19,.46],[.2,.58],[.24,.7]],[[.7,.32],[.74,.44],[.73,.56],[.69,.68]]],pts=[];
     P.forEach(function(path){for(var i=0;i<path.length-1;i++)for(var t=0;t<1;t+=.08)pts.push([path[i][0]+(path[i+1][0]-path[i][0])*t,path[i][1]+(path[i+1][1]-path[i][1])*t,i===0&&t===0])});
     var k=0;demo=setInterval(function(){if(touched||k>=pts.length-1){clearInterval(demo);return}var a=pts[k],b=pts[k+1];if(!b[2])seg(a[0]*W,a[1]*H,b[0]*W,b[1]*H,SH[0][1],.085*W);k++;draw()},26)}
   function pos(e){var r=cv.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height]}
@@ -148,7 +148,7 @@ b.addEventListener('click',function(){set(!m.classList.contains('open'))});m.add
 <footer><div class="wrap">
   <div><b>Snuggle™ Pet Salon</b><p>Expert care for dogs, cats and more.<br>Shop No 11, Apple Regency, Sinhgad Road, opp. Nanded City, Pune 411068</p><p style="margin-top:10px">© 2026 Snuggle Pet Salon</p></div>
   <div><h4>Services</h4><a href="pet-spa-bath.html">Pet spa and bath</a><a href="dog-haircut-styling.html">Haircut and styling</a><a href="pet-hygiene-care.html">Nails, ears and teeth</a><a href="ayurvedic-skin-therapy.html">Skin therapy and massage</a><a href="pet-hair-colour.html">Hair colour and tail colouring</a><a href="cat-grooming.html">Cat grooming</a><a href="gentle-care.html">Nervous pets and small pets</a></div>
-  <div><h4>Visit</h4><a href="book.html">Book an appointment</a><a href="blog.html">Blog</a><a href="pune-pet-guide.html">Pune with your pet</a><a href="colour-studio.html">Colour studio</a><a href="gallery.html">Gallery</a><a href="contact.html#faq">Questions</a><a href="https://maps.app.goo.gl/s1GJKotkAUafaSmy9" target="_blank" rel="noopener">Get directions</a><a href="https://www.instagram.com/snuggle.pet/" target="_blank" rel="noopener">Instagram @snuggle.pet</a></div>
+  <div><h4>Visit</h4><a href="book.html">Book an appointment</a><a href="blog.html">Blog</a><a href="credits.html">Photo credits</a><a href="pune-pet-guide.html">Pune with your pet</a><a href="colour-studio.html">Colour studio</a><a href="gallery.html">Gallery</a><a href="contact.html#faq">Questions</a><a href="https://maps.app.goo.gl/s1GJKotkAUafaSmy9" target="_blank" rel="noopener">Get directions</a><a href="https://www.instagram.com/snuggle.pet/" target="_blank" rel="noopener">Instagram @snuggle.pet</a></div>
 </div></footer>
 <a class="wa" href="https://wa.me/919112319116" target="_blank" rel="noopener" aria-label="Message Snuggle on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.6-1.2A9 9 0 1 0 12 3zm-3 5h1.200l1 2.400-.8 1a5 5 0 0 0 2.300 2.300l1-.8 2.300 1v1.200c0 .6-.5 1-1 1A7.200 7.200 0 0 1 8 9c0-.6.400-1 1-1z"/></svg></a>
 <nav class="bar" aria-label="Quick actions">
@@ -254,28 +254,28 @@ body .welc::before,body .welc::after{opacity:.035}
 </style>
 <style id="focus-css">
 /* Keep each pet inside its frame, whatever the crop */
-img[src$="img/hero.jpg"]{object-position:50% 30%}
-img[src$="img/tail.jpg"]{object-position:35% 45%}
-img[src$="img/ayur.jpg"]{object-position:55% 30%}
-img[src$="img/spaday.jpg"]{object-position:50% 24%}
-img[src$="img/paws.jpg"]{object-position:45% 45%}
-img[src$="img/catmassage.jpg"]{object-position:42% 56%}
-img[src$="img/goldengroom.jpg"]{object-position:22% 40%}
-img[src$="img/groomer.jpg"]{object-position:38% 40%}
-img[src$="img/bowtzu.jpg"]{object-position:50% 28%}
-img[src$="img/gingercat.jpg"]{object-position:45% 48%}
-img[src$="img/rabbit.jpg"]{object-position:40% 56%}
-img[src$="img/whitedog.jpg"]{object-position:50% 26%}
-img[src$="img/catbath.jpg"]{object-position:50% 82%}
-img[src$="img/wetpup.jpg"]{object-position:42% 36%}
-img[src$="img/colour.jpg"]{object-position:38% 34%}
-img[src$="img/whitecat.jpg"]{object-position:45% 50%}
-img[src$="img/catspa.jpg"]{object-position:58% 40%}
-img[src$="img/shihtzu.jpg"]{object-position:38% 26%}
-img[src$="img/cattrim.jpg"]{object-position:62% 34%}
-img[src$="img/birthday.jpg"]{object-position:45% 42%}
-img[src$="img/purpletail.jpg"]{object-position:35% 50%}
-img[src$="img/matted.jpg"]{object-position:50% 50%}
+img[src$="img/hero.jpg"]{object-position:45% 40%}
+img[src$="img/tail.jpg"]{object-position:50% 35%}
+img[src$="img/ayur.jpg"]{object-position:50% 50%}
+img[src$="img/spaday.jpg"]{object-position:45% 40%}
+img[src$="img/paws.jpg"]{object-position:50% 60%}
+img[src$="img/catmassage.jpg"]{object-position:62% 40%}
+img[src$="img/goldengroom.jpg"]{object-position:50% 35%}
+img[src$="img/groomer.jpg"]{object-position:68% 45%}
+img[src$="img/bowtzu.jpg"]{object-position:50% 40%}
+img[src$="img/gingercat.jpg"]{object-position:55% 50%}
+img[src$="img/rabbit.jpg"]{object-position:50% 50%}
+img[src$="img/whitedog.jpg"]{object-position:50% 40%}
+img[src$="img/catbath.jpg"]{object-position:50% 45%}
+img[src$="img/wetpup.jpg"]{object-position:50% 35%}
+img[src$="img/colour.jpg"]{object-position:50% 32%}
+img[src$="img/whitecat.jpg"]{object-position:50% 40%}
+img[src$="img/catspa.jpg"]{object-position:55% 60%}
+img[src$="img/shihtzu.jpg"]{object-position:62% 40%}
+img[src$="img/cattrim.jpg"]{object-position:50% 45%}
+img[src$="img/birthday.jpg"]{object-position:30% 75%}
+img[src$="img/purpletail.jpg"]{object-position:50% 40%}
+img[src$="img/matted.jpg"]{object-position:45% 50%}
 </style>
 <script src="assets/touchfx.js"></script>
 <script src="assets/pet.js"></script>
