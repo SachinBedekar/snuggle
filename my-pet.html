@@ -35,7 +35,7 @@
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="Snuggle Pet Salon home"><img src="img/logo.jpg" alt="Snuggle"></a>
-    <nav aria-label="Pages" class="mainnav"><div class="dd"><a class="ddt" href="index.html#services" aria-haspopup="true">Services</a><div class="drop"><a class="all" href="index.html#services">All services</a><a href="pet-spa-bath.html">Pet spa and bath</a><a href="dog-haircut-styling.html">Haircut and styling</a><a href="pet-hygiene-care.html">Nails, ears and teeth</a><a href="ayurvedic-skin-therapy.html">Skin therapy and massage</a><a href="pet-hair-colour.html">Hair colour and tail colouring</a><a href="cat-grooming.html">Cat grooming</a><a href="gentle-care.html">Nervous pets and small pets</a></div></div><a href="my-pet.html">Groom plan</a><a href="grooming-guide.html">Nose to tail</a><a href="gallery.html">Gallery</a><a href="contact.html">Visit</a></nav>
+    <nav aria-label="Pages" class="mainnav"><div class="dd"><a class="ddt" href="index.html#services" aria-haspopup="true">Services</a><div class="drop"><a class="all" href="index.html#services">All services</a><a href="pet-spa-bath.html">Pet spa and bath</a><a href="dog-haircut-styling.html">Haircut and styling</a><a href="pet-hygiene-care.html">Nails, ears and teeth</a><a href="ayurvedic-skin-therapy.html">Skin therapy and massage</a><a href="pet-hair-colour.html">Hair colour and tail colouring</a><a href="cat-grooming.html">Cat grooming</a><a href="gentle-care.html">Nervous pets and small pets</a></div></div><a href="my-pet.html">Groom plan</a><a href="colour-studio.html">Colour studio</a><div class="dd"><a class="ddt" href="pune-pet-guide.html" aria-haspopup="true">Pet parents</a><div class="drop"><a href="pune-pet-guide.html">Pune with your pet</a><a href="blog.html">Blog: do's and don'ts</a><a href="grooming-guide.html">Nose to tail guide</a></div></div><a href="gallery.html">Gallery</a><a href="contact.html">Visit</a></nav>
     <a class="btn" href="book.html">Book an appointment</a>
     <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
   </div>
@@ -49,7 +49,10 @@
   <div class="subs"><a href="index.html#services">All services</a><a href="pet-spa-bath.html">Pet spa and bath</a><a href="dog-haircut-styling.html">Haircut and styling</a><a href="pet-hygiene-care.html">Nails, ears and teeth</a><a href="ayurvedic-skin-therapy.html">Skin therapy and massage</a><a href="pet-hair-colour.html">Hair colour and tail colouring</a><a href="cat-grooming.html">Cat grooming</a><a href="gentle-care.html">Nervous pets and small pets</a></div>
   <p class="grp">Explore</p>
   <a class="big" href="my-pet.html">Your pet's groom plan</a>
+  <a class="big" href="colour-studio.html">Colour studio</a>
   <a class="big" href="grooming-guide.html">Nose to tail guide</a>
+  <a class="big" href="pune-pet-guide.html">Pune with your pet</a>
+  <a class="big" href="blog.html">Blog: do's and don'ts</a>
   <a class="big" href="gallery.html">Gallery</a>
   <a class="big" href="contact.html">Visit and questions</a>
   <div class="acts"><a class="btn" href="book.html">Book an appointment</a><a class="btn ghost" href="tel:+919112319116">Call 91123 19116</a><a class="btn ghost" href="https://wa.me/919112319116" target="_blank" rel="noopener">WhatsApp us</a></div>
@@ -75,7 +78,7 @@ b.addEventListener('click',function(){set(!m.classList.contains('open'))});m.add
 .card{position:sticky;top:96px;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 50px 80px -50px rgba(23,71,75,.55)}
 .chead{background:radial-gradient(70% 140% at 100% 0%,#2A7374 0%,transparent 60%),var(--ink);color:#C9DEDA;padding:26px 28px;display:flex;gap:20px;align-items:center}
 .ph{flex:0 0 92px;width:92px;height:92px;border-radius:50%;background:#235F61 var(--pawimg) center/34px no-repeat;border:3px solid rgba(255,255,255,.85);overflow:hidden}
-.ph img{width:100%;height:100%;object-fit:cover}
+.ph img{width:100%;height:100%;object-fit:cover;pointer-events:none}.ph{cursor:grab}
 .chead small{font:800 .64rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:#9AD9CE}
 .chead h2{color:#fff;font-size:var(--h2);margin:4px 0 6px;overflow-wrap:anywhere}.chead p{font-size:.9rem}
 .perf{height:0;border-top:2px dashed var(--line);position:relative;margin:0 22px}
@@ -148,6 +151,7 @@ b.addEventListener('click',function(){set(!m.classList.contains('open'))});m.add
     </div>
     <span class="fl">Photo (optional)</span>
     <div class="up"><label class="btn ghost" for="p-photo">Add a photo</label><input type="file" id="p-photo" accept="image/*" hidden><small>Stays on your device. It appears on the plan.</small></div>
+    <p class="sub" id="phTip" hidden style="margin-top:10px">Drag the round photo on the plan to centre your pet.</p>
   </form>
   <article class="card" aria-live="polite">
     <div class="chead"><div class="ph" id="cPh"></div><div><small>Snuggle groom plan</small><h2 id="cTitle">Your pet's groom plan</h2><p id="cMeta"></p></div></div>
@@ -171,7 +175,7 @@ b.addEventListener('click',function(){set(!m.classList.contains('open'))});m.add
   var CATS=[['Persian or long-haired','','long'],['Short-haired','','short'],['Other','','']];
   var SZ={S:'Small',M:'Medium',L:'Large'},CT={long:'Long coat',double:'Double coat',short:'Short coat'};
   var RH={long:['Every 4 to 6 weeks',5],double:['Every 6 to 8 weeks',7],short:['Every 8 to 12 weeks',10]};
-  var photo=null,sel=$('p-breed');
+  var photo=null,ppos=[50,35],sel=$('p-breed');
   function fill(list){sel.innerHTML='';list.forEach(function(b){var o=document.createElement('option');o.value=b[0];o.textContent=b[0];sel.appendChild(o)})}
   function species(){var s=q('species');$('g-breed').hidden=!(s==='Dog'||s==='Cat');$('g-size').hidden=s!=='Dog';$('g-coat').hidden=!(s==='Dog'||s==='Cat');if(s==='Dog')fill(DOGS);if(s==='Cat')fill(CATS);breed()}
   function breed(){var s=q('species'),L=s==='Dog'?DOGS:s==='Cat'?CATS:[],b=L.filter(function(x){return x[0]===sel.value})[0];if(!b)return;if(b[1])$('sz-'+b[1].toLowerCase()).checked=true;if(b[2])$('ct-'+b[2]).checked=true}
@@ -210,17 +214,19 @@ b.addEventListener('click',function(){set(!m.classList.contains('open'))});m.add
     $('cBook').href=bq;$('cBook').textContent=nm?'Book '+nm+"'s plan":'Book this plan';
     var msg='Hello Snuggle, here is the groom plan I built on your website.\n\nPet: '+(nm||'-')+' ('+meta.join(', ')+')\nTemperament: '+tp+'\nPlan: '+rec.map(function(r){return r[0]}).join(', ')+(c.length?'\nConcerns: '+c.map(function(k){return{shed:'shedding',mat:'tangles',skin:'dry or itchy skin',smell:'smell',nail:'long nails',look:'new look'}[k]}).join(', '):'')+'\n\nPlease suggest a slot and share the price. Thank you.';
     $('cWa').href='https://wa.me/919112319116?text='+encodeURIComponent(msg);
-    try{localStorage.setItem('snugglePet',JSON.stringify({name:nm,species:s,breed:sel.value,size:q('size'),coat:coat,temper:tp,cons:c,ids:ids,photo:photo}))}catch(x){try{localStorage.setItem('snugglePet',JSON.stringify({name:nm,species:s,breed:sel.value,size:q('size'),coat:coat,temper:tp,cons:c,ids:ids}))}catch(y){$('cSaved').textContent='Your plan is ready.'}}
+    try{localStorage.setItem('snugglePet',JSON.stringify({name:nm,species:s,breed:sel.value,size:q('size'),coat:coat,temper:tp,cons:c,ids:ids,photo:photo,pos:ppos}))}catch(x){try{localStorage.setItem('snugglePet',JSON.stringify({name:nm,species:s,breed:sel.value,size:q('size'),coat:coat,temper:tp,cons:c,ids:ids}))}catch(y){$('cSaved').textContent='Your plan is ready.'}}
   }
-  function showPhoto(){var ph=$('cPh'),bf=$('cBefore');ph.innerHTML='';var old=bf.querySelector('img');if(old)old.remove();if(!photo)return;var i1=new Image();i1.src=photo;i1.alt='Your pet';ph.appendChild(i1);var i2=new Image();i2.src=photo;i2.alt='Your pet before the groom';bf.insertBefore(i2,bf.firstChild)}
-  $('p-photo').addEventListener('change',function(){var f=this.files&&this.files[0];if(!f||!/^image\//.test(f.type))return;var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var m=480,k=Math.min(1,m/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=Math.round(im.width*k);cv.height=Math.round(im.height*k);cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);try{photo=cv.toDataURL('image/jpeg',.78)}catch(e){photo=null}showPhoto();build()};im.src=r.result};r.readAsDataURL(f)});
+  function showPhoto(){var ph=$('cPh'),bf=$('cBefore');ph.innerHTML='';var old=bf.querySelector('img');if(old)old.remove();if(!photo)return;var i1=new Image();i1.src=photo;i1.alt='Your pet';i1.draggable=false;ph.appendChild(i1);var i2=new Image();i2.src=photo;i2.alt='Your pet before the groom';bf.insertBefore(i2,bf.firstChild);place();if($('phTip'))$('phTip').hidden=false}
+  function place(){Array.prototype.forEach.call(document.querySelectorAll('#cPh img,#cBefore img'),function(i){i.style.objectPosition=ppos[0]+'% '+ppos[1]+'%'})}
+  (function(){var ph=$('cPh'),d=false,sx=0,sy=0;ph.style.touchAction='none';ph.addEventListener('pointerdown',function(e){if(!photo)return;d=true;sx=e.clientX;sy=e.clientY;try{ph.setPointerCapture(e.pointerId)}catch(x){}});ph.addEventListener('pointermove',function(e){if(!d)return;ppos[0]=Math.max(0,Math.min(100,ppos[0]-(e.clientX-sx)*.9));ppos[1]=Math.max(0,Math.min(100,ppos[1]-(e.clientY-sy)*.9));sx=e.clientX;sy=e.clientY;place()});['pointerup','pointercancel'].forEach(function(n){ph.addEventListener(n,function(){if(d){d=false;build()}})})})();
+  $('p-photo').addEventListener('change',function(){var f=this.files&&this.files[0];if(!f||!/^image\//.test(f.type))return;var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var m=480,k=Math.min(1,m/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=Math.round(im.width*k);cv.height=Math.round(im.height*k);cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);try{ppos=[50,35];photo=cv.toDataURL('image/jpeg',.78)}catch(e){photo=null}showPhoto();build()};im.src=r.result};r.readAsDataURL(f)});
   // restore a saved plan or a name typed on the home page
   var saved=null,draft=null;try{saved=JSON.parse(localStorage.getItem('snugglePet')||'null');draft=JSON.parse(localStorage.getItem('snuggleDraft')||'null');localStorage.removeItem('snuggleDraft')}catch(e){}
   species();
   if(draft&&draft.name){$('p-name').value=String(draft.name).slice(0,24)}
   else if(saved){try{$('p-name').value=String(saved.name||'').slice(0,24);var sp={Dog:'sp-dog',Cat:'sp-cat',Rabbit:'sp-rabbit',Other:'sp-other'}[saved.species];if(sp)$(sp).checked=true;species();if(saved.breed){sel.value=saved.breed}
     if(/^[SML]$/.test(saved.size||''))$('sz-'+saved.size.toLowerCase()).checked=true;if(/^(long|double|short)$/.test(saved.coat||''))$('ct-'+saved.coat).checked=true;if(/^(calm|wriggly|nervous)$/.test(saved.temper||''))$('tm-'+saved.temper).checked=true;
-    (saved.cons||[]).forEach(function(k){var e=$('cn-'+k);if(e)e.checked=true});if(typeof saved.photo==='string'&&saved.photo.indexOf('data:image/jpeg;base64,')===0){photo=saved.photo;showPhoto()}}catch(e){}}
+    (saved.cons||[]).forEach(function(k){var e=$('cn-'+k);if(e)e.checked=true});if(typeof saved.photo==='string'&&saved.photo.indexOf('data:image/jpeg;base64,')===0){photo=saved.photo;if(saved.pos&&saved.pos.length===2){ppos=[+saved.pos[0]||50,+saved.pos[1]||35]}showPhoto()}}catch(e){}}
   $('pf').addEventListener('change',function(e){if(e.target.name==='species')species();if(e.target===sel)breed();build()});
   $('pf').addEventListener('input',function(e){if(e.target.id==='p-name')build()});
   $('pf').addEventListener('submit',function(e){e.preventDefault()});
@@ -230,7 +236,7 @@ b.addEventListener('click',function(){set(!m.classList.contains('open'))});m.add
 <footer><div class="wrap">
   <div><b>Snuggle™ Pet Salon</b><p>Expert care for dogs, cats and more.<br>Shop No 11, Apple Regency, Sinhgad Road, opp. Nanded City, Pune 411068</p><p style="margin-top:10px">© 2026 Snuggle Pet Salon</p></div>
   <div><h4>Services</h4><a href="pet-spa-bath.html">Pet spa and bath</a><a href="dog-haircut-styling.html">Haircut and styling</a><a href="pet-hygiene-care.html">Nails, ears and teeth</a><a href="ayurvedic-skin-therapy.html">Skin therapy and massage</a><a href="pet-hair-colour.html">Hair colour and tail colouring</a><a href="cat-grooming.html">Cat grooming</a><a href="gentle-care.html">Nervous pets and small pets</a></div>
-  <div><h4>Visit</h4><a href="book.html">Book an appointment</a><a href="gallery.html">Gallery</a><a href="contact.html#faq">Questions</a><a href="https://maps.app.goo.gl/s1GJKotkAUafaSmy9" target="_blank" rel="noopener">Get directions</a><a href="https://www.instagram.com/snuggle.pet/" target="_blank" rel="noopener">Instagram @snuggle.pet</a></div>
+  <div><h4>Visit</h4><a href="book.html">Book an appointment</a><a href="blog.html">Blog</a><a href="pune-pet-guide.html">Pune with your pet</a><a href="colour-studio.html">Colour studio</a><a href="gallery.html">Gallery</a><a href="contact.html#faq">Questions</a><a href="https://maps.app.goo.gl/s1GJKotkAUafaSmy9" target="_blank" rel="noopener">Get directions</a><a href="https://www.instagram.com/snuggle.pet/" target="_blank" rel="noopener">Instagram @snuggle.pet</a></div>
 </div></footer>
 <a class="wa" href="https://wa.me/919112319116" target="_blank" rel="noopener" aria-label="Message Snuggle on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.6-1.2A9 9 0 1 0 12 3zm-3 5h1.200l1 2.400-.8 1a5 5 0 0 0 2.300 2.300l1-.8 2.300 1v1.200c0 .6-.5 1-1 1A7.200 7.200 0 0 1 8 9c0-.6.400-1 1-1z"/></svg></a>
 <nav class="bar" aria-label="Quick actions">
@@ -333,6 +339,31 @@ body .welc::before,body .welc::after{opacity:.035}
 .pstart input:focus{outline:none;border-color:var(--ink)}.pstart .btn{white-space:nowrap}
 .pstart small{display:block;margin-top:10px;color:var(--muted);font-size:.82rem}
 @media(max-width:520px){.pstart .rowp{flex-direction:column}.pstart .btn{width:100%}}
+</style>
+<style id="focus-css">
+/* Keep each pet inside its frame, whatever the crop */
+img[src$="img/hero.jpg"]{object-position:50% 30%}
+img[src$="img/tail.jpg"]{object-position:35% 45%}
+img[src$="img/ayur.jpg"]{object-position:55% 30%}
+img[src$="img/spaday.jpg"]{object-position:50% 24%}
+img[src$="img/paws.jpg"]{object-position:45% 45%}
+img[src$="img/catmassage.jpg"]{object-position:42% 56%}
+img[src$="img/goldengroom.jpg"]{object-position:22% 40%}
+img[src$="img/groomer.jpg"]{object-position:38% 40%}
+img[src$="img/bowtzu.jpg"]{object-position:50% 28%}
+img[src$="img/gingercat.jpg"]{object-position:45% 48%}
+img[src$="img/rabbit.jpg"]{object-position:40% 56%}
+img[src$="img/whitedog.jpg"]{object-position:50% 26%}
+img[src$="img/catbath.jpg"]{object-position:50% 82%}
+img[src$="img/wetpup.jpg"]{object-position:42% 36%}
+img[src$="img/colour.jpg"]{object-position:38% 34%}
+img[src$="img/whitecat.jpg"]{object-position:45% 50%}
+img[src$="img/catspa.jpg"]{object-position:58% 40%}
+img[src$="img/shihtzu.jpg"]{object-position:38% 26%}
+img[src$="img/cattrim.jpg"]{object-position:62% 34%}
+img[src$="img/birthday.jpg"]{object-position:45% 42%}
+img[src$="img/purpletail.jpg"]{object-position:35% 50%}
+img[src$="img/matted.jpg"]{object-position:50% 50%}
 </style>
 <script src="assets/touchfx.js"></script>
 <script src="assets/pet.js"></script>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your pet&#x27;s first grooming visit: do&#x27;s and don&#x27;ts | Snuggle Pet Salon</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="The first visit decides how your pet feels about grooming for years. The aim is not a perfect haircut. The aim is a pet who walks in happily the second time.">
+<meta property="og:type" content="website"><meta property="og:title" content="Your pet&#x27;s first grooming visit: do&#x27;s and don&#x27;ts | Snuggle Pet Salon"><meta property="og:description" content="The first visit decides how your pet feels about grooming for years. The aim is not a perfect haircut. The aim is a pet who walks in happily the second time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Fraunces:opsz,wght@9..144,400..600&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style id="menu-css">
+.dd{position:relative;padding:14px 0}.ddt::after{content:" ▾";font-size:.7em}
+.nav .dd .drop{display:none;top:100%}.nav .dd:hover .drop,.nav .dd:focus-within .drop{display:grid}
+.nav .drop a.all{font-weight:800;border-bottom:2px dashed var(--line);border-radius:12px 12px 0 0;margin-bottom:4px}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:#fff;padding:0;flex:0 0 46px;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.burger span{display:block;width:20px;height:2.5px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .25s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}.burger[aria-expanded=true] span:nth-child(2){opacity:0}.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.mmenu{position:fixed;inset:0;z-index:19;background:radial-gradient(60% 40% at 100% 0%,#C9ECE5 0%,transparent 70%),radial-gradient(60% 40% at 0% 100%,#FBD3DF 0%,transparent 70%),#F8FDFC;padding:96px 24px 120px;overflow-y:auto;transform:translateY(-102%);transition:transform .35s cubic-bezier(.2,.8,.2,1);visibility:hidden}
+.mmenu.open{transform:none;visibility:visible}
+.mmenu a.big{display:block;font-family:var(--display);font-size:2.2rem;line-height:1.1;text-decoration:none;padding:10px 0;border-bottom:2px dashed var(--line)}
+.mmenu .grp{font:800 .72rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin:22px 0 8px}
+.mmenu .subs{display:grid;gap:8px}
+.mmenu .subs a{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;background:#fff;border:2px solid var(--line);border-radius:999px;padding:8px 16px 8px 8px}
+.mmenu .subs a::before{content:"";flex:0 0 34px;height:34px;border-radius:50%;background:var(--blush) var(--pawimg) center/16px no-repeat}
+.mmenu .subs a:nth-child(even)::before{background-color:var(--sage)}
+.mmenu .acts{display:grid;gap:10px;margin-top:26px}.mmenu .acts .btn{width:100%}
+.mainnav{align-items:center}.nav .btn{white-space:nowrap}
+@media(max-width:860px){.nav .btn{padding:10px 14px;font-size:.8rem}.burger{display:flex}.nav .wrap{gap:10px}.nav .btn{margin-left:auto}.nav .navend{margin-left:auto}}
+@media(max-width:400px){.nav .btn{padding:10px 12px;font-size:.78rem}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Snuggle Pet Salon home"><img src="img/logo.jpg" alt="Snuggle"></a>
+    <nav aria-label="Pages" class="mainnav"><div class="dd"><a class="ddt" href="index.html#services" aria-haspopup="true">Services</a><div class="drop"><a class="all" href="index.html#services">All services</a><a href="pet-spa-bath.html">Pet spa and bath</a><a href="dog-haircut-styling.html">Haircut and styling</a><a href="pet-hygiene-care.html">Nails, ears and teeth</a><a href="ayurvedic-skin-therapy.html">Skin therapy and massage</a><a href="pet-hair-colour.html">Hair colour and tail colouring</a><a href="cat-grooming.html">Cat grooming</a><a href="gentle-care.html">Nervous pets and small pets</a></div></div><a href="my-pet.html">Groom plan</a><a href="colour-studio.html">Colour studio</a><div class="dd"><a class="ddt" href="pune-pet-guide.html" aria-haspopup="true">Pet parents</a><div class="drop"><a href="pune-pet-guide.html">Pune with your pet</a><a href="blog.html">Blog: do's and don'ts</a><a href="grooming-guide.html">Nose to tail guide</a></div></div><a href="gallery.html">Gallery</a><a href="contact.html">Visit</a></nav>
+    <a class="btn" href="book.html?svc=svc-drill">Book an appointment</a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="run-track" aria-hidden="true"><i id="runFill"></i>
+    <div class="run-dog" id="runDog"><svg viewBox="0 0 48 30"><g fill="none" stroke="#B9772F" stroke-width="3" stroke-linecap="round"><path class="la" d="M14 18L6 25M17 19L11 27M31 19L39 25M34 18L43 23"/><path class="lb" d="M14 18L17 27M17 19L21 26M31 19L27 27M34 18L31 26"/></g><path d="M8 14q-5-3-6-8" stroke="#E0A458" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="22" cy="15" rx="14" ry="6.5" fill="#E0A458"/><circle cx="38" cy="9" r="6" fill="#E0A458"/><path d="M35 5q-4 1-3 8" stroke="#B9772F" stroke-width="3.4" fill="none" stroke-linecap="round"/><circle cx="40" cy="8" r="1" fill="#17474B"/><circle cx="44" cy="10.5" r="1.3" fill="#17474B"/></svg></div>
+  </div>
+</header>
+<div class="mmenu" id="mmenu" aria-label="Site menu">
+  <a class="big" href="index.html">Home</a>
+  <p class="grp">Services</p>
+  <div class="subs"><a href="index.html#services">All services</a><a href="pet-spa-bath.html">Pet spa and bath</a><a href="dog-haircut-styling.html">Haircut and styling</a><a href="pet-hygiene-care.html">Nails, ears and teeth</a><a href="ayurvedic-skin-therapy.html">Skin therapy and massage</a><a href="pet-hair-colour.html">Hair colour and tail colouring</a><a href="cat-grooming.html">Cat grooming</a><a href="gentle-care.html">Nervous pets and small pets</a></div>
+  <p class="grp">Explore</p>
+  <a class="big" href="my-pet.html">Your pet's groom plan</a>
+  <a class="big" href="colour-studio.html">Colour studio</a>
+  <a class="big" href="grooming-guide.html">Nose to tail guide</a>
+  <a class="big" href="pune-pet-guide.html">Pune with your pet</a>
+  <a class="big" href="blog.html">Blog: do's and don'ts</a>
+  <a class="big" href="gallery.html">Gallery</a>
+  <a class="big" href="contact.html">Visit and questions</a>
+  <div class="acts"><a class="btn" href="book.html">Book an appointment</a><a class="btn ghost" href="tel:+919112319116">Call 91123 19116</a><a class="btn ghost" href="https://wa.me/919112319116" target="_blank" rel="noopener">WhatsApp us</a></div>
+</div>
+<script>(function(){var b=document.getElementById('burger'),m=document.getElementById('mmenu');if(!b||!m)return;function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');document.documentElement.style.overflow=o?'hidden':''}
+b.addEventListener('click',function(){set(!m.classList.contains('open'))});m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
+
+<style>
+.bh{padding:50px 0 0;background:linear-gradient(120deg,#FDE3EB 0%,#F2FAF8 50%,#D8F3EC 100%)}
+.bh .wrap{padding-bottom:36px}.bh h1{max-width:22ch}.bh .lede{color:var(--muted);max-width:44rem;margin-top:16px}
+.bl{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:40px 24px 80px}.bl>*{min-width:0}
+.bl a{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.bl a:hover{transform:translateY(-5px);box-shadow:0 36px 60px -40px rgba(23,71,75,.55)}
+.bl a:first-child{grid-column:span 2;flex-direction:row}.bl a:first-child img{width:48%;height:auto;aspect-ratio:auto}
+.bl img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.bl div{padding:24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.bl small,.dd2 small{font:800 .64rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+.bl h2{font-size:var(--h3);line-height:1.2}.bl p{color:var(--muted);font-size:.95rem}
+.bl a,.bl a *{text-decoration:none}.bl span{margin-top:auto;padding-top:8px;font-weight:800;font-size:.86rem;color:var(--teal)}
+.art{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}.art>*{min-width:0}
+.art img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;box-shadow:0 50px 80px -50px rgba(23,71,75,.6)}
+.bh .meta{font:800 .66rem var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-top:18px}
+.dd2{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:44px 24px 0}.dd2>*{min-width:0}
+.col{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px}
+.col h2{font-size:var(--h2);margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.col h2 i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-style:normal;font:800 1.1rem var(--body);color:#fff;background:var(--teal);flex:0 0 38px}
+.col.no h2 i{background:var(--rose)}
+.col.no{background:#FFF8FA;border-color:#F6CBD8}
+.col ol{list-style:none;display:grid;gap:0}
+.col li{padding:16px 0;border-top:1px solid var(--line)}.col.no li{border-color:#F6CBD8}
+.col li b{display:block;font-family:var(--display);font-weight:500;font-size:var(--h4);margin-bottom:4px}
+.col li span{color:var(--muted);font-size:.96rem}
+.vet{margin:20px 24px 0;background:var(--ink);color:#fff;border-radius:16px;padding:28px 30px;display:grid;grid-template-columns:auto 1fr;gap:8px 24px;align-items:center}
+.vet b{font:800 .66rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:#F7B9CB}.vet p{color:#E3F1EE}
+.fin{padding:36px 24px 80px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.fin p{flex-basis:100%;color:var(--muted);font-size:.84rem;margin-top:14px}
+@media(max-width:900px){.bl{grid-template-columns:1fr;padding:26px 20px 60px}.bl a:first-child{grid-column:auto;flex-direction:column}.bl a:first-child img{width:100%;aspect-ratio:16/10}.art,.dd2{grid-template-columns:1fr}.dd2{padding:26px 20px 0}.vet{margin:18px 20px 0;grid-template-columns:1fr}.fin{padding:28px 20px 60px}.col{padding:22px}}
+</style>
+<section class="bh"><div class="wrap art"><div>
+  <p class="crumb"><a href="index.html">Home</a> / <a href="blog.html">Blog</a> / First grooming visit do&#x27;s and don&#x27;ts</p>
+  <p class="eyebrow">First timers</p><h1>Your pet&#x27;s first grooming visit: do&#x27;s and don&#x27;ts</h1><p class="lede">The first visit decides how your pet feels about grooming for years. The aim is not a perfect haircut. The aim is a pet who walks in happily the second time.</p><p class="meta">2 minute read · By the Snuggle team</p></div>
+  <img src="img/catmassage.jpg" alt="A cat relaxing during a gentle massage"></div></section>
+<div class="wrap dd2"><div class="col yes"><h2><i aria-hidden="true">✓</i>Do</h2><ol><li><b>Ask your vet when they are ready</b><span>Puppies and kittens should be cleared by the vet, with vaccinations on track, before visiting a salon.</span></li><li><b>Practise at home first</b><span>Touch paws, lift ears, run a brush over the back, switch on a hair dryer in the next room.</span></li><li><b>Tell the groomer everything</b><span>Fears, sore spots, allergies, age, anything that happened at a past salon. It all helps.</span></li><li><b>Take a walk and a toilet break before</b><span>A pet who has moved around a little settles more easily on the table.</span></li><li><b>Keep the first session simple</b><span>A bath, a dry and a tidy is plenty. The full style can wait for visit two.</span></li></ol></div><div class="col no"><h2><i aria-hidden="true">✕</i>Don't</h2><ol><li><b>Do not arrive in a rush</b><span>They read your mood. Come a few minutes early and let them sniff around.</span></li><li><b>Do not feed a big meal just before</b><span>A light stomach is more comfortable for a first bath.</span></li><li><b>Do not make a dramatic goodbye</b><span>A calm handover tells them there is nothing to worry about.</span></li><li><b>Do not expect a show cut on day one</b><span>If they are nervous, a good groomer will stop early. That is the right call.</span></li><li><b>Do not wait until the coat is matted</b><span>A first visit that has to deal with knots is a harder first memory.</span></li></ol></div></div>
+<div class="wrap" style="padding:0"><div class="vet"><b>When to call the vet</b><p>If your pet is very young, elderly, unwell or recovering from surgery, check with your vet before booking.</p></div></div>
+<div class="wrap fin"><a class="btn" href="book.html?svc=svc-bath">Book a gentle first visit</a><a class="btn ghost" href="gentle-care.html">Nervous pets and small animals</a><a class="btn ghost" href="blog.html">More do's and don'ts</a><p>General grooming guidance from a salon, not veterinary advice. Every pet is different: when in doubt, ask your vet.</p></div>
+<footer><div class="wrap">
+  <div><b>Snuggle™ Pet Salon</b><p>Expert care for dogs, cats and more.<br>Shop No 11, Apple Regency, Sinhgad Road, opp. Nanded City, Pune 411068</p><p style="margin-top:10px">© 2026 Snuggle Pet Salon</p></div>
+  <div><h4>Services</h4><a href="pet-spa-bath.html">Pet spa and bath</a><a href="dog-haircut-styling.html">Haircut and styling</a><a href="pet-hygiene-care.html">Nails, ears and teeth</a><a href="ayurvedic-skin-therapy.html">Skin therapy and massage</a><a href="pet-hair-colour.html">Hair colour and tail colouring</a><a href="cat-grooming.html">Cat grooming</a><a href="gentle-care.html">Nervous pets and small pets</a></div>
+  <div><h4>Visit</h4><a href="book.html">Book an appointment</a><a href="blog.html">Blog</a><a href="pune-pet-guide.html">Pune with your pet</a><a href="colour-studio.html">Colour studio</a><a href="gallery.html">Gallery</a><a href="contact.html#faq">Questions</a><a href="https://maps.app.goo.gl/s1GJKotkAUafaSmy9" target="_blank" rel="noopener">Get directions</a><a href="https://www.instagram.com/snuggle.pet/" target="_blank" rel="noopener">Instagram @snuggle.pet</a></div>
+</div></footer>
+<a class="wa" href="https://wa.me/919112319116" target="_blank" rel="noopener" aria-label="Message Snuggle on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.6-1.2A9 9 0 1 0 12 3zm-3 5h1.200l1 2.400-.8 1a5 5 0 0 0 2.300 2.300l1-.8 2.300 1v1.200c0 .6-.5 1-1 1A7.200 7.200 0 0 1 8 9c0-.6.400-1 1-1z"/></svg></a>
+<nav class="bar" aria-label="Quick actions">
+  <a href="index.html"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+  <a href="index.html#services"><svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8 16L20 4M16 16L4 4"/></svg>Services</a>
+  <a class="main" href="book.html?svc=svc-drill"><span><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span>Book</a>
+  <a href="gallery.html"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 16l5-5 4 4 3-3 6 6"/></svg>Gallery</a>
+  <a href="tel:+919112319116"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2 1.500a11 11 0 0 0 5.500 5.500L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg>Call</a>
+</nav>
+<script src="assets/site.js"></script>
+<style id="type-scale">
+/* One type scale for the whole site */
+:root{--h1:clamp(2.1rem,3.9vw,3.2rem);--h2:clamp(1.65rem,2.7vw,2.25rem);--h3:1.3rem;--h4:1.08rem;--display:"Fraunces",Georgia,"Times New Roman",serif;--script:"Caveat Brush","Segoe Print",cursive}
+body h1,body h2,body h3,body legend{font-weight:500;letter-spacing:-.015em}
+body .items b,body .faq summary,body .checks b,body .coat b,body .facts b,body .cnt b,body .score,body .callout .num,body .glass b,body .meter b,body .days b,body footer b,body .mmenu a.big,body .pq blockquote,body .q{font-weight:500;letter-spacing:-.01em}
+body .eyebrow,body .note,body .circ figcaption,body .arch span,body .pol figcaption,body .kin div,body .tub .won,body .dye .nm{font-family:var(--script);letter-spacing:0}
+body .kin b{font-weight:400}
+body .faq summary{line-height:1.25}
+body{font-size:16px}
+body .hero h1,body .phero h1,body .phead h1{font-size:var(--h1);line-height:1.04}
+body h2{font-size:var(--h2);line-height:1.08}
+body h3,body legend,body .cat h3,body .sig h3,body .next3 h3,body .pcard h3,body .bsum h3,body .svcgrid h3,body .why4 h3,body .tl h3,body .sum h3,body .help h3,body .info3 h3,body .rel h3,body .coat h3,body .col3 h3,body .duo h3,body .stairs h3,body .flow h3,body .find h3,body .steps h3{font-size:var(--h3);line-height:1.12}
+body .items b,body .faq summary,body .checks b,body .coat b,body .pcard .bn b,body .circ figcaption,body .dye .nm,body .pol figcaption{font-size:var(--h4)}
+body .eyebrow{font-size:1.05rem}
+body .hero .lede,body .phero .lede,body .phead .lede{font-size:1.05rem}
+body .q{font-size:1.25rem;line-height:1.35}
+body .facts b{font-size:1.9rem}
+body .cnt b{font-size:clamp(2.2rem,3.6vw,3rem)}
+body .score{font-size:clamp(3.2rem,6vw,4.4rem)}
+body .callout .num{font-size:clamp(2.2rem,4.6vw,3.4rem)}
+body .kin div{font-size:clamp(2.4rem,5.4vw,4.4rem)}
+body .pq blockquote{font-size:clamp(1.9rem,3.6vw,2.8rem)}
+body .glass b{font-size:1.6rem}body .note,body .arch span{font-size:1.2rem}
+body .meter b{font-size:2.2rem}
+body .mmenu a.big{font-size:1.6rem}
+body footer b{font-size:1.5rem}
+body .days b{font-size:1.35rem}
+body .face b{font-size:3rem}
+</style>
+<style id="premium-system">
+/* The guide's quiet style, applied to the whole site: hairlines, white cards, small-caps labels */
+body .eyebrow{display:flex;align-items:center;gap:12px;font:800 .68rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--teal);background:none;padding:0;border-radius:0;transform:none;margin-bottom:16px}
+body .eyebrow::before{content:"";flex:0 0 28px;height:1.5px;background:var(--rose)}
+body .band .eyebrow,body .callout .eyebrow,body .phero.ctr .eyebrow{justify-content:center}
+body .flow .eyebrow,body .phero.dark .eyebrow,body .sess .eyebrow{background:none;color:#9AD9CE}
+body .head h2::after,body .why h2::after,body .scrub h2::after{display:none}
+body em.u{background-size:100% .15em;padding-bottom:.06em}
+body .btn{border-width:1.5px;font-weight:700}
+body .kin div{font-family:var(--display);font-style:italic;font-weight:400;color:#C9DEDA}body .kin b{font-style:normal;font-weight:500;color:var(--ink)}
+body .stack .note{background:#fff;font-family:var(--display);font-style:italic;font-size:1.05rem;border-radius:10px;padding:12px 18px;transform:translateZ(140px) rotate(-3deg)}
+body .glass{border-radius:12px}body .stack .a{border-radius:18px}body .stack .b{border-radius:14px}
+body .arch span{background:#fff;font:800 .64rem var(--body);letter-spacing:.18em;text-transform:uppercase;line-height:1.5;transform:none;border-radius:8px;padding:10px 14px}
+body .pol figcaption,body .dye .nm,body .tub .won{font-family:var(--display)}
+body .circ figcaption{background:none!important;transform:none!important;font:800 .66rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--teal);margin-top:14px;padding:0;display:block}
+body .items{gap:0 34px;border-top:1px solid var(--line)}
+body .items li:nth-child(n){background:none;border-radius:0;border-bottom:1px solid var(--line);padding:14px 0;grid-template-columns:40px 1fr}
+body .items li:nth-child(n)::before{width:40px;height:40px;background-color:transparent;border:1px solid var(--line);background-size:17px}
+body .svcgrid a,body .sig a,body .col3 article,body .duo article,body .rel a,body .faq details,body .panel{border:1px solid var(--line);border-radius:16px;background:#fff}
+body .why4 div:nth-child(n),body .checks li{border:1px solid var(--line);border-radius:16px;background:#fff}
+body .coat div:nth-child(n){background:#fff;border:1px solid var(--line);border-top:3px solid var(--ink);border-radius:14px}
+body .coat div:nth-child(2){border-top-color:var(--rose)}body .coat div:nth-child(3){border-top-color:#D9B44A}
+body .stairs li:nth-child(n){background:#fff;border:1px solid var(--line);border-bottom:3px solid var(--ink);border-radius:14px 14px 0 0}
+body [data-tilt]::after,body .svcgrid a[data-tilt]::after{border-radius:16px}
+body .next3 a,body .row2 img,body .strip3 img:nth-child(n),body .pp .a,body .tub{border-radius:18px}
+body .tour a,body .wall img,body .cf a,body .pp .b,body .m4 img,body .face{border-radius:14px}
+body .sum,body .help,body .bsum{border-radius:16px}
+body .wimg .a{border-radius:18px;aspect-ratio:4/5;border:0;box-shadow:0 40px 70px -40px rgba(23,71,75,.6)}
+body .wimg .b{border-radius:14px;border:6px solid #fff;box-shadow:0 30px 50px -30px rgba(23,71,75,.6)}
+body .blob img{border-radius:18px;border:0;box-shadow:0 40px 70px -40px rgba(23,71,75,.6)}
+body .circ img,body .circ figure:nth-child(2) img{border:6px solid #fff;box-shadow:0 0 0 1px var(--line),0 30px 50px -30px rgba(23,71,75,.5)}
+body .sig img:nth-child(n),body .sig a:nth-child(n) img{border:0;box-shadow:0 0 0 1px var(--line)}
+body .col3 img:nth-child(n),body .col3 article:nth-child(n) img{border:0;box-shadow:0 0 0 1px var(--line)}
+body .arch img{border:0}
+body .q{border-top:1px solid var(--line)}body .hours td{border-bottom:1px solid var(--line)}
+body .flow li{border-top:1px solid rgba(255,255,255,.25)}
+body .callout,body .band,body .info3{border-top:1px solid var(--line)}
+body .col3 li{border-top:1px solid var(--line)}
+body .tl li::after{border-top:1px solid var(--line)}
+body .tl li:nth-child(n)::before{background:#fff;border:1.5px solid var(--ink);width:44px;height:44px;font-size:1.15rem}
+body .checks li::before,body .ticks li:nth-child(n)::before{background-color:transparent;border:1px solid var(--line)}
+body p.note{background:#fff;border:1px solid var(--line);border-left:3px solid #D9B44A;border-radius:12px}
+body p.note b{font-size:var(--h4);font-weight:500;margin-bottom:4px}
+body .opt span{border-width:1.5px}body .days .opt span{border-radius:10px}
+body input[type=text],body input[type=tel],body textarea{border-width:1.5px;border-radius:10px}
+body .faq summary::after,body .faq details[open] summary::after{background:none;border:1px solid var(--line)}
+body .svcgrid span,body .sig span,body .next3 span,body .more{border-bottom:1.5px solid var(--ink)}
+body .mmenu a.big{border-bottom:1px solid var(--line)}
+body .mmenu .subs{gap:0}body .mmenu .subs a{border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:12px 0}
+body .mmenu .subs a::before{background-color:transparent;border:1px solid var(--line)}
+body .nav .drop{border:1px solid var(--line);border-radius:14px}
+body .welc::before,body .welc::after{opacity:.035}
+@media(max-width:860px){body .tl li::after{border-top:0;border-left:1px solid var(--line)}}
+</style>
+<style id="plan-css">
+.petrib{display:block;margin-top:15px;text-align:center;background:var(--ink);color:#fff;font-weight:700;font-size:.84rem;padding:10px 16px;text-decoration:none}
+.petrib::after{content:" →"}
+.pstart{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 14px;max-width:33rem;margin:0 0 18px;box-shadow:0 30px 50px -36px rgba(23,71,75,.5)}
+.pstart label{font:800 .66rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--teal);display:block;margin-bottom:10px}
+.pstart .rowp{display:flex;gap:10px}.pstart input{flex:1;min-width:0;font:inherit;color:var(--ink);padding:12px 14px;border:1.5px solid var(--line);border-radius:10px}
+.pstart input:focus{outline:none;border-color:var(--ink)}.pstart .btn{white-space:nowrap}
+.pstart small{display:block;margin-top:10px;color:var(--muted);font-size:.82rem}
+@media(max-width:520px){.pstart .rowp{flex-direction:column}.pstart .btn{width:100%}}
+</style>
+<style id="focus-css">
+/* Keep each pet inside its frame, whatever the crop */
+img[src$="img/hero.jpg"]{object-position:50% 30%}
+img[src$="img/tail.jpg"]{object-position:35% 45%}
+img[src$="img/ayur.jpg"]{object-position:55% 30%}
+img[src$="img/spaday.jpg"]{object-position:50% 24%}
+img[src$="img/paws.jpg"]{object-position:45% 45%}
+img[src$="img/catmassage.jpg"]{object-position:42% 56%}
+img[src$="img/goldengroom.jpg"]{object-position:22% 40%}
+img[src$="img/groomer.jpg"]{object-position:38% 40%}
+img[src$="img/bowtzu.jpg"]{object-position:50% 28%}
+img[src$="img/gingercat.jpg"]{object-position:45% 48%}
+img[src$="img/rabbit.jpg"]{object-position:40% 56%}
+img[src$="img/whitedog.jpg"]{object-position:50% 26%}
+img[src$="img/catbath.jpg"]{object-position:50% 82%}
+img[src$="img/wetpup.jpg"]{object-position:42% 36%}
+img[src$="img/colour.jpg"]{object-position:38% 34%}
+img[src$="img/whitecat.jpg"]{object-position:45% 50%}
+img[src$="img/catspa.jpg"]{object-position:58% 40%}
+img[src$="img/shihtzu.jpg"]{object-position:38% 26%}
+img[src$="img/cattrim.jpg"]{object-position:62% 34%}
+img[src$="img/birthday.jpg"]{object-position:45% 42%}
+img[src$="img/purpletail.jpg"]{object-position:35% 50%}
+img[src$="img/matted.jpg"]{object-position:50% 50%}
+</style>
+<script src="assets/touchfx.js"></script>
+<script src="assets/pet.js"></script>
+</body>
+</html>
