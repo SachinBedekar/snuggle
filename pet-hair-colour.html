@@ -36,7 +36,7 @@
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="Snuggle Pet Salon home"><img src="img/logo.jpg" alt="Snuggle"></a>
-    <nav aria-label="Pages" class="mainnav"><a href="index.html">Home</a><div class="dd"><a class="ddt" href="index.html#services" aria-haspopup="true">Services</a><div class="drop"><a class="all" href="index.html#services">All services</a><a href="pet-spa-bath.html">Pet spa and bath</a><a href="dog-haircut-styling.html">Haircut and styling</a><a href="pet-hygiene-care.html">Nails, ears and teeth</a><a href="ayurvedic-skin-therapy.html">Skin therapy and massage</a><a href="pet-hair-colour.html">Hair colour and tail colouring</a><a href="cat-grooming.html">Cat grooming</a><a href="gentle-care.html">Nervous pets and small pets</a></div></div><a href="grooming-guide.html">Nose to tail</a><a href="gallery.html">Gallery</a><a href="contact.html">Visit</a></nav>
+    <nav aria-label="Pages" class="mainnav"><div class="dd"><a class="ddt" href="index.html#services" aria-haspopup="true">Services</a><div class="drop"><a class="all" href="index.html#services">All services</a><a href="pet-spa-bath.html">Pet spa and bath</a><a href="dog-haircut-styling.html">Haircut and styling</a><a href="pet-hygiene-care.html">Nails, ears and teeth</a><a href="ayurvedic-skin-therapy.html">Skin therapy and massage</a><a href="pet-hair-colour.html">Hair colour and tail colouring</a><a href="cat-grooming.html">Cat grooming</a><a href="gentle-care.html">Nervous pets and small pets</a></div></div><a href="my-pet.html">Groom plan</a><a href="grooming-guide.html">Nose to tail</a><a href="gallery.html">Gallery</a><a href="contact.html">Visit</a></nav>
     <a class="btn" href="book.html?svc=svc-tail,svc-hl">Book an appointment</a>
     <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
   </div>
@@ -49,6 +49,7 @@
   <p class="grp">Services</p>
   <div class="subs"><a href="index.html#services">All services</a><a href="pet-spa-bath.html">Pet spa and bath</a><a href="dog-haircut-styling.html">Haircut and styling</a><a href="pet-hygiene-care.html">Nails, ears and teeth</a><a href="ayurvedic-skin-therapy.html">Skin therapy and massage</a><a href="pet-hair-colour.html">Hair colour and tail colouring</a><a href="cat-grooming.html">Cat grooming</a><a href="gentle-care.html">Nervous pets and small pets</a></div>
   <p class="grp">Explore</p>
+  <a class="big" href="my-pet.html">Your pet's groom plan</a>
   <a class="big" href="grooming-guide.html">Nose to tail guide</a>
   <a class="big" href="gallery.html">Gallery</a>
   <a class="big" href="contact.html">Visit and questions</a>
@@ -159,6 +160,17 @@ body .nav .drop{border:1px solid var(--line);border-radius:14px}
 body .welc::before,body .welc::after{opacity:.035}
 @media(max-width:860px){body .tl li::after{border-top:0;border-left:1px solid var(--line)}}
 </style>
+<style id="plan-css">
+.petrib{display:block;margin-top:15px;text-align:center;background:var(--ink);color:#fff;font-weight:700;font-size:.84rem;padding:10px 16px;text-decoration:none}
+.petrib::after{content:" →"}
+.pstart{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 14px;max-width:33rem;margin:0 0 18px;box-shadow:0 30px 50px -36px rgba(23,71,75,.5)}
+.pstart label{font:800 .66rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--teal);display:block;margin-bottom:10px}
+.pstart .rowp{display:flex;gap:10px}.pstart input{flex:1;min-width:0;font:inherit;color:var(--ink);padding:12px 14px;border:1.5px solid var(--line);border-radius:10px}
+.pstart input:focus{outline:none;border-color:var(--ink)}.pstart .btn{white-space:nowrap}
+.pstart small{display:block;margin-top:10px;color:var(--muted);font-size:.82rem}
+@media(max-width:520px){.pstart .rowp{flex-direction:column}.pstart .btn{width:100%}}
+</style>
 <script src="assets/touchfx.js"></script>
+<script src="assets/pet.js"></script>
 </body>
 </html>
