@@ -9,7 +9,7 @@
 <meta property="og:type" content="website"><meta property="og:title" content="Dog Grooming Guide by Breed and Size | Snuggle Pet Salon"><meta property="og:description" content="Professional grooming for dogs, cats and small pets in Pune. Spa baths, haircuts, hygiene, skin therapy and safe colour.">
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "additionalType": "https://schema.org/PetStore", "name": "Snuggle Pet Salon", "telephone": "+91 91123 19116", "address": {"@type": "PostalAddress", "streetAddress": "Shop No 11, Apple Regency, Sinhgad Road, opp. Nanded City, Nanded Fata", "addressLocality": "Pune", "addressRegion": "Maharashtra", "postalCode": "411068", "addressCountry": "IN"}, "geo": {"@type": "GeoCoordinates", "latitude": 18.4567745, "longitude": 73.8021341}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Friday", "Saturday", "Sunday"], "opens": "10:30", "closes": "19:30"}], "sameAs": ["https://www.instagram.com/snuggle.pet/"], "areaServed": "Pune"}]</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Fraunces:opsz,wght@9..144,400..600&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* Plan: the tone of Snuggle's own Instagram creatives. Soft mint and pink washes on white, dark teal brush lettering, pink brush pills and underlines, small hand-drawn sparks, round icon dots. Real photos and 3D motion keep it polished. */
 :root{--bg:#F2FAF8;--white:#FFFFFF;--ink:#17474B;--teal:#2A6F70;--muted:#55777A;--sage:#DDF1EC;--rose:#EE8FAB;--pink:#F7B9CB;--blush:#FDE9EF;--sun:#F8DF86;--line:#C4E3DC;
@@ -208,6 +208,7 @@ b.addEventListener('click',function(){set(!m.classList.contains('open'))});m.add
           <svg id="dogStage" viewBox="30 60 470 300" role="img" aria-label="Illustration of the selected dog breed with numbered grooming spots"></svg>
           <button class="btn play" type="button" id="exPlay">Play the full groom</button>
         </div>
+        <div class="sizebar" id="exSize" aria-hidden="true"><span data-s="S">Small</span><span data-s="M">Medium</span><span data-s="L">Large</span></div>
       </div>
       <div>
         <p class="exlab">What we do, part by part</p>
@@ -599,10 +600,10 @@ footer b{font-weight:400;font-size:2rem}
       o+='<rect x="'+(hx+14)+'" y="'+(hy-2)+'" width="'+(sl+20)+'" height="32" rx="15" fill="'+(b.face||b.c)+'"/>';
       if(g==='long')for(var q=0;q<5;q++)o+='<circle cx="'+(hx+16+q*9)+'" cy="'+(hy+30+(q%2)*5)+'" r="11" fill="'+b.c+'"/>';
       var nx=hx+14+sl+16;o+='<circle cx="'+nx+'" cy="'+(hy+7)+'" r="7.5" fill="'+INK+'"/>';
-      o+='<circle cx="'+(hx+12)+'" cy="'+(hy-10)+'" r="5.5" fill="'+INK+'"/><circle cx="'+(hx+13.5)+'" cy="'+(hy-12)+'" r="1.8" fill="#fff"/>';
+      o+='<circle cx="'+(hx+12)+'" cy="'+(hy-10)+'" r="5.5" fill="'+INK+'"/><circle cx="'+(hx+13.5)+'" cy="'+(hy-12)+'" r="2.6" fill="#EDF5F2"/>';
       if(b.ear==='flop')o+='<ellipse cx="'+(hx-18)+'" cy="'+(hy+8)+'" rx="16" ry="35" transform="rotate(12 '+(hx-18)+' '+(hy+8)+')" fill="'+b.c2+'"/>';
       if(b.ear==='drop')o+='<ellipse cx="'+(hx-20)+'" cy="'+(hy+(g==='long'?16:0))+'" rx="'+(g==='long'?17:14)+'" ry="'+(g==='long'?40:22)+'" transform="rotate(14 '+(hx-20)+' '+hy+')" fill="'+b.c2+'"/>';
-      var bw=function(x,y,sc){return '<g transform="translate('+x+' '+y+') scale('+sc+')"><path d="M0 0 L-16 -11 L-16 11Z M0 0 L16 -11 L16 11Z" fill="#F29DB6"/><circle r="5" fill="#EE8FAB"/></g>'};
+      var bw=function(){return ''};
       if(g==='long')o+='<circle cx="'+(hx-2)+'" cy="'+(hy-hr-6)+'" r="12" fill="'+b.c+'"/>'+bw(hx-2,hy-hr+4,.8);
       var foam='';for(var f=0;f<9;f++)foam+='<circle class="fb" cx="'+(bx-rx+24+f*(rx*2-48)/8).toFixed(1)+'" cy="'+(by-ry-2+(f%2)*9)+'" r="'+(11+(f%3)*4)+'" fill="#fff" stroke="#BFE3DC" stroke-width="2"/>';
       o+='<g class="fx" data-fx="coat">'+foam+'</g><g class="fx" data-fx="finish">'+bw(bx+rx-30,by-34,1.15)+'</g>';
@@ -610,14 +611,15 @@ footer b{font-weight:400;font-size:2rem}
       var ty=b.tail==='curl'?ay-62:b.tail==='stub'?ay-8:ay-40,tx=b.tail==='curl'?ax-26:b.tail==='stub'?ax-14:ax-38;
       return {svg:o,hs:{coat:[bx-10,by-ry-2],skin:[bx+6,by+ry-10],ears:[hx-20,b.ear==='point'?hy-46:hy+6],eyes:[hx+12,hy-30],teeth:[hx+26+sl*.5,hy+30],paws:[bx+rx-20,G-8],tail:[tx,ty],finish:[bx+rx-2,by+14]},top:hy-hr-(b.ear==='point'?26:b.mane?20:4)}}
 
-    function render(){var b=cur,s=SC[b.size],a=art(b),cx=255,hs='';
+    var SIL='#1D5557',SIL2='#4A8486';
+    function render(){var b=Object.assign({},cur,{c:SIL,c2:SIL2,face:SIL,tan:null,white:0}),s=SC[b.size],a=art(b),cx=255,hs='';
       PARTS.forEach(function(p,i){var q=a.hs[p.k],x=cx+(q[0]-cx)*s,y=G+(q[1]-G)*s;
-        hs+='<g class="hs'+(i===part?' on':'')+'" data-i="'+i+'" transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+')"><circle class="r" r="11"/><circle class="d" r="11"/><text>'+(i+1)+'</text></g>'});
-      var topY=G+(a.top-G)*s;stage.innerHTML='<path d="M62 '+G+'V'+topY.toFixed(1)+'M54 '+topY.toFixed(1)+'h120" fill="none" stroke="#17474B" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round" opacity=".45"/><path d="M56 '+G+'h12" stroke="#17474B" stroke-width="2" opacity=".45"/><ellipse cx="255" cy="'+(G+6)+'" rx="'+(170*s)+'" ry="'+(13*s)+'" fill="#A9D6CC"/><path d="M20 '+(G+8)+'H500" stroke="#8FC5BC" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>'+
+        hs+='<g class="hs'+(i===part?' on':'')+'" data-i="'+i+'" transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+')"><circle class="r" r="9"/><circle class="d" r="9"/><text>'+(i+1)+'</text></g>'});
+      var topY=G+(a.top-G)*s;Array.prototype.forEach.call(document.querySelectorAll('#exSize span'),function(x){x.classList.toggle('on',x.getAttribute('data-s')===cur.size)});stage.innerHTML='<g fill="none" stroke="#17474B" opacity=".07"><circle cx="255" cy="236" r="70"/><circle cx="255" cy="236" r="125"/><circle cx="255" cy="236" r="180"/></g><path d="M62 '+G+'V'+topY.toFixed(1)+'M54 '+topY.toFixed(1)+'h120" fill="none" stroke="#17474B" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round" opacity=".45"/><path d="M56 '+G+'h12" stroke="#17474B" stroke-width="2" opacity=".45"/><ellipse cx="255" cy="'+(G+6)+'" rx="'+(170*s)+'" ry="'+(13*s)+'" fill="#D6E8E3"/><path d="M20 '+(G+8)+'H500" stroke="#8FC5BC" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>'+
         '<g id="dogArt" transform="translate('+cx+' '+G+') scale('+s+') translate('+(-cx)+' '+(-G)+')">'+a.svg+'</g>'+hs;
-      E('exBadge').textContent=SZ[b.size]+' breed';fx();card();sum()}
+      E('exBadge').textContent=cur.name;fx();card();sum()}
     function fx(){var k=PARTS[part].k;Array.prototype.forEach.call(stage.querySelectorAll('.fx'),function(g){g.classList.toggle('on',g.getAttribute('data-fx')===k)});
-      var t=stage.querySelector('.tailp');if(t)t.setAttribute('stroke',k==='tail'?'#F29DB6':cur.c);
+      var t=stage.querySelector('.tailp');if(t)t.setAttribute('stroke',SIL);
       Array.prototype.forEach.call(stage.querySelectorAll('.hs'),function(g){g.classList.toggle('on',+g.getAttribute('data-i')===part)});
       Array.prototype.forEach.call(E('exParts').querySelectorAll('button'),function(x,i){x.setAttribute('aria-pressed',i===part)})}
     function card(){var p=PARTS[part];E('exCard').innerHTML='<h3>'+(part+1)+'. '+p.t+'</h3><p>'+p.d+'</p><p class="bn"><b>For a '+cur.name+'</b>'+note(p.k,cur)+'</p>'}
@@ -734,15 +736,20 @@ footer b{font-weight:400;font-size:2rem}
 </script>
 <style id="type-scale">
 /* One type scale for the whole site */
-:root{--h1:clamp(2.2rem,4.2vw,3.4rem);--h2:clamp(1.75rem,2.9vw,2.4rem);--h3:1.45rem;--h4:1.2rem}
+:root{--h1:clamp(2.1rem,3.9vw,3.2rem);--h2:clamp(1.65rem,2.7vw,2.25rem);--h3:1.3rem;--h4:1.08rem;--display:"Fraunces",Georgia,"Times New Roman",serif;--script:"Caveat Brush","Segoe Print",cursive}
+body h1,body h2,body h3,body legend{font-weight:500;letter-spacing:-.015em}
+body .items b,body .faq summary,body .checks b,body .coat b,body .facts b,body .cnt b,body .score,body .callout .num,body .glass b,body .meter b,body .days b,body footer b,body .mmenu a.big,body .pq blockquote,body .q{font-weight:500;letter-spacing:-.01em}
+body .eyebrow,body .note,body .circ figcaption,body .arch span,body .pol figcaption,body .kin div,body .tub .won,body .dye .nm{font-family:var(--script);letter-spacing:0}
+body .kin b{font-weight:400}
+body .faq summary{line-height:1.25}
 body{font-size:16px}
 body .hero h1,body .phero h1,body .phead h1{font-size:var(--h1);line-height:1.04}
 body h2{font-size:var(--h2);line-height:1.08}
 body h3,body legend,body .cat h3,body .sig h3,body .next3 h3,body .pcard h3,body .bsum h3,body .svcgrid h3,body .why4 h3,body .tl h3,body .sum h3,body .help h3,body .info3 h3,body .rel h3,body .coat h3,body .col3 h3,body .duo h3,body .stairs h3,body .flow h3,body .find h3,body .steps h3{font-size:var(--h3);line-height:1.12}
 body .items b,body .faq summary,body .checks b,body .coat b,body .pcard .bn b,body .circ figcaption,body .dye .nm,body .pol figcaption{font-size:var(--h4)}
-body .eyebrow,body .stage .badge{font-size:1.05rem}
+body .eyebrow{font-size:1.05rem}
 body .hero .lede,body .phero .lede,body .phead .lede{font-size:1.05rem}
-body .q{font-size:1.3rem}
+body .q{font-size:1.25rem;line-height:1.35}
 body .facts b{font-size:1.9rem}
 body .cnt b{font-size:clamp(2.2rem,3.6vw,3rem)}
 body .score{font-size:clamp(3.2rem,6vw,4.4rem)}
@@ -755,6 +762,38 @@ body .mmenu a.big{font-size:1.6rem}
 body footer b{font-size:1.5rem}
 body .days b{font-size:1.35rem}
 body .face b{font-size:3rem}
+</style>
+<style id="guide-premium">
+/* Nose to tail guide: a quiet diagram, not a cartoon */
+body .ex{background:#fff;border:0}
+body .exlab{letter-spacing:.2em;font-size:.66rem}
+body .chip{border-width:1.5px;font-weight:600;font-size:.84rem;padding:7px 15px}
+body .stage{border-radius:18px;border:1px solid var(--line);background:radial-gradient(62% 62% at 50% 60%,#fff 0%,#EDF5F2 100%)}
+body .stage .badge{background:none;transform:none;font:800 .66rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--teal);padding:0;left:22px;top:20px}
+body .stage .play{background:#fff;color:var(--ink);border:1px solid var(--ink);padding:9px 16px;font-size:.76rem;letter-spacing:.06em}
+body .stage .play:hover{background:var(--ink);color:#fff}
+body .fx{display:none}
+body .hs circle.d{fill:#fff;stroke:#17474B;stroke-width:1.5}
+body .hs text{font:700 10px Nunito,sans-serif;fill:#17474B}
+body .hs.on circle.d{fill:#17474B}body .hs.on text{fill:#fff}
+body .hs circle.r{stroke:#17474B;stroke-width:1.5}
+@keyframes ping{0%{r:9px;opacity:.55}100%{r:24px;opacity:0}}
+.sizebar{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px}
+.sizebar span{border-top:3px solid var(--line);padding-top:8px;font:800 .66rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:#9DB8B4;transition:color .3s,border-color .3s}
+.sizebar span.on{border-color:var(--ink);color:var(--ink)}
+body .parts{gap:0 26px;border-top:1px solid var(--line);margin-bottom:0}
+body .parts li{border-bottom:1px solid var(--line)}
+body .parts button{border:0;border-radius:0;background:none;padding:13px 2px;font-weight:600;font-size:.94rem;color:var(--muted)}
+body .parts button:hover{color:var(--ink)}
+body .parts button b{background:none;border:1.5px solid currentColor;flex:0 0 26px;width:26px;height:26px;font-size:.72rem;font-weight:700}
+body .parts button[aria-pressed=true]{background:none;color:var(--ink);font-weight:800}
+body .parts button[aria-pressed=true] b{background:var(--ink);border-color:var(--ink);color:#fff}
+body .pcard{background:#fff;border:1px solid var(--line);border-left:3px solid var(--rose);border-radius:12px;margin-top:24px;padding:24px 26px}
+body .pcard p{color:var(--muted)}
+body .pcard .bn{border-top:1px solid var(--line);color:var(--ink)}
+body .pcard .bn b{font-family:var(--body);font-weight:800;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);margin-bottom:6px}
+body .bsum{border-radius:12px}
+body .bsum dt{letter-spacing:.2em;font-size:.64rem}
 </style>
 <script src="assets/touchfx.js"></script>
 </body>
