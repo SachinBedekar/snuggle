@@ -47,6 +47,9 @@ section{padding:92px 0}
     </nav>
     <a class="btn" href="#book">Book an appointment</a>
   </div>
+  <div class="run-track" aria-hidden="true"><i id="runFill"></i>
+    <div class="run-dog" id="runDog"><svg viewBox="0 0 48 30"><g fill="none" stroke="#B9772F" stroke-width="3" stroke-linecap="round"><path class="la" d="M14 18L6 25M17 19L11 27M31 19L39 25M34 18L43 23"/><path class="lb" d="M14 18L17 27M17 19L21 26M31 19L27 27M34 18L31 26"/></g><path d="M8 14q-5-3-6-8" stroke="#E0A458" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="22" cy="15" rx="14" ry="6.5" fill="#E0A458"/><circle cx="38" cy="9" r="6" fill="#E0A458"/><path d="M35 5q-4 1-3 8" stroke="#B9772F" stroke-width="3.4" fill="none" stroke-linecap="round"/><circle cx="40" cy="8" r="1" fill="#17474B"/><circle cx="44" cy="10.5" r="1.3" fill="#17474B"/></svg></div>
+  </div>
 </header>
 
 <style>
@@ -511,6 +514,28 @@ textarea{resize:vertical;min-height:72px}
   </div>
 </section>
 
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Quick answers</p><h2>Questions pet parents <em class="u">ask</em></h2></div></div>
+    <div class="cols">
+      <div>
+        <details open><summary>Which pets do you groom?</summary><p>Dogs of every breed and size, cats, rabbits and other small pets.</p></details>
+        <details><summary>How do I book an appointment?</summary><p>Pick your services, a date and a time in the booking form. Your request goes to the salon on WhatsApp and the team confirms the slot. You can also call 91123 19116.</p></details>
+        <details><summary>How much does grooming cost?</summary><p>It depends on breed, size and coat condition. The salon shares the exact price when confirming your appointment, before you visit.</p></details>
+        <details><summary>My pet gets nervous. Can you help?</summary><p>Yes. Ask for the Snuggle Drill, a calm, low-stress session built on patience and trust. Mention it in the notes when you book.</p></details>
+        <details><summary>Is the hair colour safe?</summary><p>Tail colouring and highlights use non-toxic, pet-friendly dye, for both dogs and cats.</p></details>
+        <details><summary>When are you open?</summary><p>10:30 am to 7:30 pm every day except Thursday, when the salon is closed.</p></details>
+      </div>
+      <aside class="help">
+        <h3>Not sure what your pet needs?</h3>
+        <p>Tell the team about your pet's coat and they will suggest the right session.</p>
+        <a class="btn" href="tel:+919112319116">Call 91123 19116</a>
+        <a class="btn ghost" href="https://wa.me/919112319116" target="_blank" rel="noopener">Message on WhatsApp</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
 <style>
 .find .grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:50px}
 .find h3{font-size:1.5rem;margin-bottom:12px}
@@ -562,9 +587,48 @@ footer b{font-family:var(--display);font-weight:500;font-size:1.6rem;color:#fff}
   <span>Expert care for dogs, cats and more · Pune</span>
   <span>© 2026 Snuggle Pet Salon</span>
 </div></footer>
-<div class="bar"><a class="btn" href="#book">Book now</a><a class="btn ghost" href="tel:+919112319116">Call</a></div>
+<a class="wa" href="https://wa.me/919112319116" target="_blank" rel="noopener" aria-label="Message Snuggle on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.6-1.2A9 9 0 1 0 12 3zm-3 5h1.200l1 2.400-.8 1a5 5 0 0 0 2.300 2.300l1-.8 2.300 1v1.200c0 .6-.5 1-1 1A7.200 7.200 0 0 1 8 9c0-.6.400-1 1-1z"/></svg></a>
+<nav class="bar" aria-label="Quick actions">
+  <a href="#top"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+  <a href="#services"><svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8 16L20 4M16 16L4 4"/></svg>Services</a>
+  <a class="main" href="#book"><span><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span>Book</a>
+  <a href="#gallery"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 16l5-5 4 4 3-3 6 6"/></svg>Gallery</a>
+  <a href="tel:+919112319116"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2 1.500a11 11 0 0 0 5.500 5.500L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg>Call</a>
+</nav>
 
 <style>
+/* Paw cursor, running dog progress, tab bar, FAQ */
+:root{--cp:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3E%3Cg fill='%23EE8FAB' stroke='%23fff' stroke-width='1.6'%3E%3Cellipse cx='15' cy='19.5' rx='6.5' ry='5.5'/%3E%3Cellipse cx='6' cy='13' rx='2.7' ry='3.4'/%3E%3Cellipse cx='11.5' cy='7' rx='2.7' ry='3.6'/%3E%3Cellipse cx='18.5' cy='7' rx='2.7' ry='3.6'/%3E%3Cellipse cx='24' cy='13' rx='2.7' ry='3.4'/%3E%3C/g%3E%3C/svg%3E") 15 15,pointer;--pawimg:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 30 30'%3E%3Cg fill='%2317474B' stroke='none' stroke-width='1.6'%3E%3Cellipse cx='15' cy='19.5' rx='6.5' ry='5.5'/%3E%3Cellipse cx='6' cy='13' rx='2.7' ry='3.4'/%3E%3Cellipse cx='11.5' cy='7' rx='2.7' ry='3.6'/%3E%3Cellipse cx='18.5' cy='7' rx='2.7' ry='3.6'/%3E%3Cellipse cx='24' cy='13' rx='2.7' ry='3.4'/%3E%3C/g%3E%3C/svg%3E")}
+html{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3E%3Cg fill='%2317474B' stroke='%23fff' stroke-width='1.6'%3E%3Cellipse cx='15' cy='19.5' rx='6.5' ry='5.5'/%3E%3Cellipse cx='6' cy='13' rx='2.7' ry='3.4'/%3E%3Cellipse cx='11.5' cy='7' rx='2.7' ry='3.6'/%3E%3Cellipse cx='18.5' cy='7' rx='2.7' ry='3.6'/%3E%3Cellipse cx='24' cy='13' rx='2.7' ry='3.4'/%3E%3C/g%3E%3C/svg%3E") 15 15,auto}
+a,button,label,summary,.opt input,[data-tilt],.cf a{cursor:var(--cp)}
+#cur{display:none}
+.pawp{position:fixed;width:18px;height:18px;margin:-9px 0 0 -9px;background:var(--pawimg) center/contain no-repeat;pointer-events:none;z-index:98;opacity:.4;animation:pawfade 1.1s forwards}
+@keyframes pawfade{60%{opacity:.3}to{opacity:0}}
+.run-track{position:absolute;left:0;right:0;bottom:-15px;height:15px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M2 14l2-8 1 8M8 14l1-11 2 11M14 14l2-7 1 7M19 14l2-12 1 12M25 14l1-6 1 6' fill='none' stroke='%236FC36D' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") left bottom/28px 14px repeat-x}
+.run-track i{position:absolute;left:0;bottom:0;height:4px;width:0;background:#4FAE5A;border-radius:0 4px 4px 0}
+.run-dog{position:absolute;bottom:3px;left:0;width:46px;height:29px}
+.run-dog svg{width:100%;height:100%;display:block;overflow:visible}
+.run-dog.back svg{transform:scaleX(-1)}
+.run-dog .lb{opacity:0}
+.run-dog.run .la{animation:legA .26s steps(1) infinite}.run-dog.run .lb{animation:legB .26s steps(1) infinite}.run-dog.run svg{animation:bob .26s steps(2) infinite}
+@keyframes legA{0%{opacity:1}50%{opacity:0}}@keyframes legB{0%{opacity:0}50%{opacity:1}}@keyframes bob{50%{translate:0 -2px}}
+.faq .cols{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start}
+.faq details{background:#fff;border:2px solid var(--line);border-radius:22px;padding:0 22px;margin-bottom:12px}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;font-family:var(--display);font-size:1.5rem;line-height:1.15}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--body);font-weight:700;font-size:1.3rem;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:var(--blush);display:grid;place-items:center;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg);background:var(--sage)}
+.faq details p{color:var(--muted);padding:0 0 18px;max-width:38rem}
+.help{background:var(--ink);color:#C9DEDA;border-radius:26px;padding:30px;position:sticky;top:100px}
+.help h3{color:#fff;font-size:2.2rem;margin-bottom:10px}
+.help .btn{width:100%;margin-top:12px;background:#fff;color:var(--ink);border-color:#fff}.help .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.wa{position:fixed;right:20px;bottom:24px;z-index:31;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 26px -10px rgba(10,60,40,.7);transition:transform .2s}
+.wa:hover{transform:scale(1.08)}.wa svg{width:28px;height:28px;fill:#fff}
+.bar{left:0;right:0;bottom:0;gap:0;background:#fff;border-top:2px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom));align-items:flex-end;justify-content:space-around}
+.bar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:.66rem;font-weight:800;color:var(--muted);text-decoration:none;padding:4px 0}
+.bar a svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bar a.main{color:var(--ink)}.bar a.main span{width:50px;height:50px;margin-top:-26px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;border:4px solid #fff;box-shadow:0 8px 18px -8px rgba(23,71,75,.7)}
+@media(max-width:860px){.faq .cols{grid-template-columns:1fr}.help{position:static}.wa{bottom:86px;right:14px;width:50px;height:50px}footer{padding-bottom:110px}}
 /* Responsive layer */
 body{overflow-x:clip}
 .book .grid>*,.story>*,.why .wrap>*,.scrub .wrap>*,.hero .top>*,.cat>*{min-width:0}
@@ -649,7 +713,7 @@ footer b{font-weight:400;font-size:2rem}
       P.forEach(function(m){m.userData.bx=m.userData.nx*W;m.userData.by=m.userData.ny*H;m.userData.r=m.userData.r0*k;m.visible=show})}
     function size(){var w=hero.clientWidth,h=hero.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();place()}
     size();if(window.ResizeObserver)new ResizeObserver(size).observe(hero);else addEventListener('resize',size);
-    hero.addEventListener('pointermove',function(e){if(!show)return;ray.setFromCamera({x:mx,y:-my},C);var h=ray.intersectObjects(P)[0];hov=h?h.object:null;hero.style.cursor=hov?'pointer':'';
+    hero.addEventListener('pointermove',function(e){if(!show)return;ray.setFromCamera({x:mx,y:-my},C);var h=ray.intersectObjects(P)[0];hov=h?h.object:null;hero.style.cursor=hov?'var(--cp)':'';
       if(hov){var r=hero.getBoundingClientRect();lab.textContent=hov.userData.label;lab.style.left=(e.clientX-r.left)+'px';lab.style.top=(e.clientY-r.top)+'px'}lab.style.opacity=hov?1:0});
     hero.addEventListener('pointerleave',function(){hov=null;lab.style.opacity=0});
     hero.addEventListener('click',function(e){if(hov&&!e.target.closest('a,button'))document.getElementById('gallery').scrollIntoView({behavior:calm?'auto':'smooth'})});
@@ -686,15 +750,19 @@ footer b{font-weight:400;font-size:2rem}
   addEventListener('load',function(){cf.scrollLeft=it[4].offsetLeft+it[4].offsetWidth/2-cf.clientWidth/2;lay()});
 
 
-  // Cursor ring
-  var cur=document.createElement('div');cur.id='cur';document.body.appendChild(cur);var cx=-100,cy=-100,tx=-100,ty=-100;
-  addEventListener('pointermove',function(e){tx=e.clientX;ty=e.clientY;cur.classList.toggle('big',!!(e.target.closest&&e.target.closest('a,button,label,[data-tilt],#scrubCv')))});
-  (function mv(){cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;cur.style.transform='translate('+cx+'px,'+cy+'px)';requestAnimationFrame(mv)})();
+  // Paw print trail behind the cursor
+  if(!calm){var px0=0,py0=0,side=1;addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;var dx=e.clientX-px0,dy=e.clientY-py0,d=Math.sqrt(dx*dx+dy*dy);if(d<70)return;
+    var el=document.createElement('div');el.className='pawp';el.style.left=(e.clientX-dy/d*9*side)+'px';el.style.top=(e.clientY+dx/d*9*side+16)+'px';el.style.transform='rotate('+(Math.atan2(dy,dx)*57.3+90)+'deg)';
+    document.body.appendChild(el);setTimeout(function(){el.remove()},1150);side=-side;px0=e.clientX;py0=e.clientY})}
 
   // Kinetic type and the scroll-driven prism
   var kin=document.getElementById('kin'),sess=document.getElementById('session'),prism=document.getElementById('prism'),steps=document.getElementById('steps').children,sTick=false;
   sess.classList.add('js');
-  function onScroll(){sTick=false;kin.style.transform='translateX('+(-(window.scrollY||0)*.35)+'px)';
+  var runDog=document.getElementById('runDog'),runFill=document.getElementById('runFill'),lastY=0,runT=0;
+  function onScroll(){sTick=false;var y=window.scrollY||0,max=document.documentElement.scrollHeight-innerHeight,pr=max>0?Math.max(0,Math.min(1,y/max)):0;
+    runDog.style.left='calc('+(pr*100)+'% - '+(pr*46)+'px)';runFill.style.width='calc('+(pr*100)+'% - '+(pr*30)+'px)';
+    if(y!==lastY){runDog.classList.toggle('back',y<lastY);runDog.classList.add('run');clearTimeout(runT);runT=setTimeout(function(){runDog.classList.remove('run')},160);lastY=y}
+    kin.style.transform='translateX('+(-(window.scrollY||0)*.35)+'px)';
     if(innerWidth<=860)return;var r=sess.getBoundingClientRect(),p=Math.max(0,Math.min(1,-r.top/(r.height-innerHeight)));
     prism.style.transform='translateZ(-206px) rotateX('+(p*288)+'deg)';var k=Math.round(p*4);
     for(var i=0;i<steps.length;i++)steps[i].classList.toggle('on',i===k)}
@@ -727,7 +795,7 @@ footer b{font-weight:400;font-size:2rem}
     Array.prototype.forEach.call(document.querySelectorAll('[data-count]'),function(el){var to=+el.getAttribute('data-count'),dec=+(el.getAttribute('data-dec')||0),t0=null;
       function st(t){if(!t0)t0=t;var k=Math.min((t-t0)/1400,1),e=1-Math.pow(1-k,3);el.textContent=(to*e).toFixed(dec);if(k<1)requestAnimationFrame(st)}requestAnimationFrame(st)});
     if(window.IntersectionObserver){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
-      Array.prototype.forEach.call(document.querySelectorAll('.head,.cat,.panel,.sum,.q,.find .grid>div,.scrub .tub'),function(el,i){
+      Array.prototype.forEach.call(document.querySelectorAll('.head,.cat,.panel,.sum,.q,.find .grid>div,.scrub .tub,.faq details,.help'),function(el,i){
         if(el.getBoundingClientRect().top>innerHeight){el.classList.add('rv');if(el.matches('.sess li'))el.style.transitionDelay=(i%5*90)+'ms';io.observe(el)}})}
   }
 })();
