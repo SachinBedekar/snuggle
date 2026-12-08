@@ -125,7 +125,7 @@ b.addEventListener('click',function(){set(!m.classList.contains('open'))});m.add
   function bw(){return +$('bs').value/100*W}
   function link(){var n=Object.keys(used);$('wac').href='https://wa.me/919112319116?text='+encodeURIComponent('Hello Snuggle, I tried the colour studio on your website and would like to book pet hair colour'+(n.length?' in '+n.join(' and ').toLowerCase():'')+'. Please suggest a slot and share the price. Thank you.')}
   function load(src,isDemo){clearInterval(demo);var im=new Image();im.onload=function(){base=im;W=Math.min(1000,Math.max(im.naturalWidth,700));H=Math.round(W*im.naturalHeight/im.naturalWidth);cv.width=paint.width=W;cv.height=paint.height=H;undo=[];used={};draw();link();if(isDemo)runDemo()};im.src=src}
-  function runDemo(){var P=[[[.22,.34],[.19,.46],[.2,.58],[.24,.7]],[[.7,.32],[.74,.44],[.73,.56],[.69,.68]]],pts=[];
+  function runDemo(){var P=[[[.22,.22],[.19,.3],[.2,.38],[.24,.45]],[[.8,.2],[.84,.3],[.83,.4],[.79,.47]]],pts=[];
     P.forEach(function(path){for(var i=0;i<path.length-1;i++)for(var t=0;t<1;t+=.08)pts.push([path[i][0]+(path[i+1][0]-path[i][0])*t,path[i][1]+(path[i+1][1]-path[i][1])*t,i===0&&t===0])});
     var k=0;demo=setInterval(function(){if(touched||k>=pts.length-1){clearInterval(demo);return}var a=pts[k],b=pts[k+1];if(!b[2])seg(a[0]*W,a[1]*H,b[0]*W,b[1]*H,SH[0][1],.085*W);k++;draw()},26)}
   function pos(e){var r=cv.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height]}
@@ -254,28 +254,28 @@ body .welc::before,body .welc::after{opacity:.035}
 </style>
 <style id="focus-css">
 /* Keep each pet inside its frame, whatever the crop */
-img[src$="img/hero.jpg"]{object-position:45% 40%}
-img[src$="img/tail.jpg"]{object-position:50% 35%}
-img[src$="img/ayur.jpg"]{object-position:50% 50%}
-img[src$="img/spaday.jpg"]{object-position:45% 40%}
-img[src$="img/paws.jpg"]{object-position:50% 60%}
-img[src$="img/catmassage.jpg"]{object-position:62% 40%}
-img[src$="img/goldengroom.jpg"]{object-position:50% 35%}
-img[src$="img/groomer.jpg"]{object-position:68% 45%}
-img[src$="img/bowtzu.jpg"]{object-position:50% 40%}
-img[src$="img/gingercat.jpg"]{object-position:55% 50%}
-img[src$="img/rabbit.jpg"]{object-position:50% 50%}
-img[src$="img/whitedog.jpg"]{object-position:50% 40%}
+img[src$="img/hero.jpg"]{object-position:45% 45%}
+img[src$="img/tail.jpg"]{object-position:50% 60%}
+img[src$="img/ayur.jpg"]{object-position:50% 40%}
+img[src$="img/spaday.jpg"]{object-position:50% 55%}
+img[src$="img/paws.jpg"]{object-position:50% 40%}
+img[src$="img/catmassage.jpg"]{object-position:50% 50%}
+img[src$="img/goldengroom.jpg"]{object-position:55% 40%}
+img[src$="img/groomer.jpg"]{object-position:60% 45%}
+img[src$="img/bowtzu.jpg"]{object-position:50% 45%}
+img[src$="img/gingercat.jpg"]{object-position:45% 35%}
+img[src$="img/rabbit.jpg"]{object-position:50% 45%}
+img[src$="img/whitedog.jpg"]{object-position:50% 35%}
 img[src$="img/catbath.jpg"]{object-position:50% 45%}
-img[src$="img/wetpup.jpg"]{object-position:50% 35%}
-img[src$="img/colour.jpg"]{object-position:50% 32%}
-img[src$="img/whitecat.jpg"]{object-position:50% 40%}
-img[src$="img/catspa.jpg"]{object-position:55% 60%}
-img[src$="img/shihtzu.jpg"]{object-position:62% 40%}
-img[src$="img/cattrim.jpg"]{object-position:50% 45%}
-img[src$="img/birthday.jpg"]{object-position:30% 75%}
-img[src$="img/purpletail.jpg"]{object-position:50% 40%}
-img[src$="img/matted.jpg"]{object-position:45% 50%}
+img[src$="img/wetpup.jpg"]{object-position:55% 50%}
+img[src$="img/colour.jpg"]{object-position:40% 60%}
+img[src$="img/whitecat.jpg"]{object-position:45% 30%}
+img[src$="img/catspa.jpg"]{object-position:50% 45%}
+img[src$="img/shihtzu.jpg"]{object-position:55% 45%}
+img[src$="img/cattrim.jpg"]{object-position:55% 70%}
+img[src$="img/birthday.jpg"]{object-position:50% 40%}
+img[src$="img/purpletail.jpg"]{object-position:55% 50%}
+img[src$="img/matted.jpg"]{object-position:45% 40%}
 </style>
 <script src="assets/touchfx.js"></script>
 <script src="assets/pet.js"></script>
