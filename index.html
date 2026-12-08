@@ -29,6 +29,26 @@ section{padding:76px 0}
 .rv{opacity:0;transform:translateY(34px)}.rv.in{opacity:1;transform:none;transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style id="menu-css">
+.dd{position:relative;padding:14px 0}.ddt::after{content:" ▾";font-size:.7em}
+.nav .dd .drop{display:none;top:100%}.nav .dd:hover .drop,.nav .dd:focus-within .drop{display:grid}
+.nav .drop a.all{font-weight:800;border-bottom:2px dashed var(--line);border-radius:12px 12px 0 0;margin-bottom:4px}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:#fff;padding:0;flex:0 0 46px;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.burger span{display:block;width:20px;height:2.5px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .25s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}.burger[aria-expanded=true] span:nth-child(2){opacity:0}.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.mmenu{position:fixed;inset:0;z-index:19;background:radial-gradient(60% 40% at 100% 0%,#C9ECE5 0%,transparent 70%),radial-gradient(60% 40% at 0% 100%,#FBD3DF 0%,transparent 70%),#F8FDFC;padding:96px 24px 120px;overflow-y:auto;transform:translateY(-102%);transition:transform .35s cubic-bezier(.2,.8,.2,1);visibility:hidden}
+.mmenu.open{transform:none;visibility:visible}
+.mmenu a.big{display:block;font-family:var(--display);font-size:2.2rem;line-height:1.1;text-decoration:none;padding:10px 0;border-bottom:2px dashed var(--line)}
+.mmenu .grp{font:800 .72rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin:22px 0 8px}
+.mmenu .subs{display:grid;gap:8px}
+.mmenu .subs a{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;background:#fff;border:2px solid var(--line);border-radius:999px;padding:8px 16px 8px 8px}
+.mmenu .subs a::before{content:"";flex:0 0 34px;height:34px;border-radius:50%;background:var(--blush) var(--pawimg) center/16px no-repeat}
+.mmenu .subs a:nth-child(even)::before{background-color:var(--sage)}
+.mmenu .acts{display:grid;gap:10px;margin-top:26px}.mmenu .acts .btn{width:100%}
+.mainnav{align-items:center}.nav .btn{white-space:nowrap}
+@media(max-width:860px){.nav .btn{padding:10px 14px;font-size:.8rem}.burger{display:flex}.nav .wrap{gap:10px}.nav .btn{margin-left:auto}.nav .navend{margin-left:auto}}
+@media(max-width:400px){.nav .btn{padding:10px 12px;font-size:.78rem}}
+</style>
 </head>
 <body>
 
@@ -44,13 +64,27 @@ section{padding:76px 0}
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="Snuggle Pet Salon home"><img src="img/logo.jpg" alt="Snuggle"></a>
-    <nav aria-label="Pages"><a href="index.html">Home</a><details><summary>Services</summary><div class="drop"><a href="pet-spa-bath.html">Pet spa and bath</a><a href="dog-haircut-styling.html">Haircut and styling</a><a href="pet-hygiene-care.html">Nails, ears and teeth</a><a href="ayurvedic-skin-therapy.html">Skin therapy and massage</a><a href="pet-hair-colour.html">Hair colour and tail colouring</a><a href="cat-grooming.html">Cat grooming</a><a href="gentle-care.html">Nervous pets and small pets</a></div></details><a href="grooming-guide.html">Nose to tail</a><a href="gallery.html">Gallery</a><a href="contact.html">Visit</a></nav>
-    <a class="btn" href="book.html">Book an appointment</a>
+    <nav aria-label="Pages" class="mainnav"><a href="index.html">Home</a><div class="dd"><a class="ddt" href="index.html#services" aria-haspopup="true">Services</a><div class="drop"><a class="all" href="index.html#services">All services</a><a href="pet-spa-bath.html">Pet spa and bath</a><a href="dog-haircut-styling.html">Haircut and styling</a><a href="pet-hygiene-care.html">Nails, ears and teeth</a><a href="ayurvedic-skin-therapy.html">Skin therapy and massage</a><a href="pet-hair-colour.html">Hair colour and tail colouring</a><a href="cat-grooming.html">Cat grooming</a><a href="gentle-care.html">Nervous pets and small pets</a></div></div><a href="grooming-guide.html">Nose to tail</a><a href="gallery.html">Gallery</a><a href="contact.html">Visit</a></nav>
+    <span class="navend"><a class="navcall" href="tel:+919112319116">91123 19116</a><a class="btn" href="book.html">Book an appointment</a></span>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
   </div>
   <div class="run-track" aria-hidden="true"><i id="runFill"></i>
     <div class="run-dog" id="runDog"><svg viewBox="0 0 48 30"><g fill="none" stroke="#B9772F" stroke-width="3" stroke-linecap="round"><path class="la" d="M14 18L6 25M17 19L11 27M31 19L39 25M34 18L43 23"/><path class="lb" d="M14 18L17 27M17 19L21 26M31 19L27 27M34 18L31 26"/></g><path d="M8 14q-5-3-6-8" stroke="#E0A458" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="22" cy="15" rx="14" ry="6.5" fill="#E0A458"/><circle cx="38" cy="9" r="6" fill="#E0A458"/><path d="M35 5q-4 1-3 8" stroke="#B9772F" stroke-width="3.4" fill="none" stroke-linecap="round"/><circle cx="40" cy="8" r="1" fill="#17474B"/><circle cx="44" cy="10.5" r="1.3" fill="#17474B"/></svg></div>
   </div>
 </header>
+<div class="mmenu" id="mmenu" aria-label="Site menu">
+  <a class="big" href="index.html">Home</a>
+  <p class="grp">Services</p>
+  <div class="subs"><a href="index.html#services">All services</a><a href="pet-spa-bath.html">Pet spa and bath</a><a href="dog-haircut-styling.html">Haircut and styling</a><a href="pet-hygiene-care.html">Nails, ears and teeth</a><a href="ayurvedic-skin-therapy.html">Skin therapy and massage</a><a href="pet-hair-colour.html">Hair colour and tail colouring</a><a href="cat-grooming.html">Cat grooming</a><a href="gentle-care.html">Nervous pets and small pets</a></div>
+  <p class="grp">Explore</p>
+  <a class="big" href="grooming-guide.html">Nose to tail guide</a>
+  <a class="big" href="gallery.html">Gallery</a>
+  <a class="big" href="contact.html">Visit and questions</a>
+  <div class="acts"><a class="btn" href="book.html">Book an appointment</a><a class="btn ghost" href="tel:+919112319116">Call 91123 19116</a><a class="btn ghost" href="https://wa.me/919112319116" target="_blank" rel="noopener">WhatsApp us</a></div>
+</div>
+<script>(function(){var b=document.getElementById('burger'),m=document.getElementById('mmenu');if(!b||!m)return;function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');document.documentElement.style.overflow=o?'hidden':''}
+b.addEventListener('click',function(){set(!m.classList.contains('open'))});m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
+
 
 <style>
 .hero{position:relative;overflow:hidden;padding:84px 0 0;color:#DCEAE6;background:radial-gradient(120% 90% at 82% 8%,#236A6C 0%,#0F3A3D 52%,#092729 100%)}
@@ -103,12 +137,13 @@ section{padding:76px 0}
   <div class="wrap top">
     <div>
       <p class="eyebrow">Pet grooming salon · Sinhgad Road, Pune</p>
-      <h1>Grooming done with patience, and a great deal of <em class="u">care</em>.</h1>
+      <h1 id="heroH">Grooming done with patience, and a great deal of <em class="u">care</em>.</h1>
       <p class="lede">Snuggle is a professional grooming salon for dogs, cats and small pets. Warm baths, precise cuts, skin therapies and safe colour, at a pace your pet is comfortable with.</p>
       <div class="cta">
         <a class="btn" href="book.html">Book an appointment</a>
-        <a class="btn ghost" href="#services">View services</a>
+        <a class="btn ghost" href="tel:+919112319116">Call 91123 19116</a>
       </div>
+      <div class="hdots" id="hdots" aria-label="Headline"><button type="button" aria-label="Headline 1" aria-pressed="true"></button><button type="button" aria-label="Headline 2" aria-pressed="false"></button><button type="button" aria-label="Headline 3" aria-pressed="false"></button></div>
       <p class="status"><span class="dot" id="openDot"></span><span id="openText">Open 10:30 am to 7:30 pm · Closed Thursdays</span></p>
     </div>
     <div class="pics">
@@ -135,6 +170,24 @@ section{padding:76px 0}
 <div class="kin" aria-hidden="true"><div id="kin">Bath · <b>Cut</b> · Colour · <b>Care</b> · Bath · <b>Cut</b> · Colour · <b>Care</b> · Bath · <b>Cut</b> · Colour · <b>Care</b> · </div></div>
 
 
+<section class="welc"><div class="wrap">
+  <div class="wimg"><img class="a" src="img/groomer.jpg" alt="A Snuggle groomer with a Rottweiler"><img class="b" src="img/bowtzu.jpg" alt="A Shih Tzu with a bow after grooming"></div>
+  <div>
+    <p class="eyebrow">Welcome to Snuggle</p>
+    <h2>Pune's stress-free <em class="u">grooming</em> spot</h2>
+    <p class="t">Snuggle is a pet grooming salon on Sinhgad Road where every session moves at your pet's pace. From gentle warm baths to precision snips, quiet care and patience go into every single coat. You are not just choosing a groomer. You are trusting us with family.</p>
+    <ul class="ticks"><li>Rated 4.9 on Google by 181 pet parents</li><li>Dogs, cats, rabbits and small pets all welcome</li><li>Safe, non-toxic colour and a low-stress approach for nervous pets</li></ul>
+    <div class="cta"><a class="btn" href="tel:+919112319116">Call now</a><a class="btn ghost" href="contact.html">Visit the salon</a></div>
+  </div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+  <div class="head"><div><p class="eyebrow">Only at Snuggle</p><h2>Three things pets get <em class="u">here</em></h2></div><p>The signatures that regulars ask for by name.</p></div>
+  <div class="sig">
+    <a href="pet-hair-colour.html"><img src="img/tail.jpg" alt="A tail coloured bright orange"><h3>Signature tail colouring</h3><p>Safe, non-toxic, pet-friendly colour that makes the tail the most stylish thing in the room.</p><span>See the colours</span></a>
+    <a href="ayurvedic-skin-therapy.html"><img src="img/ayur.jpg" alt="A Labrador in the green herbal mask"><h3>The green mask</h3><p>An Ayurvedic herbal therapy that targets skin health and gives the deepest cleanse.</p><span>See the therapy</span></a>
+    <a href="gentle-care.html"><img src="img/spaday.jpg" alt="A calm dog after its groom"><h3>The Snuggle Drill</h3><p>Patience, zero-pressure cuddles and positive vibes for pets who find grooming scary.</p><span>See how it works</span></a>
+  </div>
+</div></section>
 <style>
 .head{display:grid;grid-template-columns:1fr 1fr;gap:20px 60px;align-items:end;margin-bottom:54px}
 .head p:last-child{color:var(--muted);max-width:30rem}
@@ -272,6 +325,16 @@ textarea{resize:vertical;min-height:72px}
 .q cite{display:block;font-family:var(--body);font-style:normal;font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:12px}
 @media(max-width:860px){.rev .grid{grid-template-columns:1fr;gap:40px}}
 </style>
+<section class="cnt"><div class="wrap">
+  <div><b data-cnt="4.9" data-dec="1">4.9</b><span>Google rating</span></div>
+  <div><b data-cnt="181">181</b><span>Reviews from pet parents</span></div>
+  <div><b data-cnt="172">172</b><span>Five-star reviews</span></div>
+  <div><b data-cnt="173">173</b><span>Grooming stories on Instagram</span></div>
+</div></section>
+<section><div class="wrap">
+  <div class="head"><div><p class="eyebrow">Image tour</p><h2>A peek inside the <em class="u">salon</em></h2></div><p><a href="gallery.html" style="font-weight:800">Open the full gallery</a></p></div>
+  <div class="tour"><a href="gallery.html"><img src="img/whitedog.jpg" alt="A pet at Snuggle Pet Salon"></a><a href="gallery.html"><img src="img/catbath.jpg" alt="A pet at Snuggle Pet Salon"></a><a href="gallery.html"><img src="img/hero.jpg" alt="A pet at Snuggle Pet Salon"></a><a href="gallery.html"><img src="img/wetpup.jpg" alt="A pet at Snuggle Pet Salon"></a><a href="gallery.html"><img src="img/catspa.jpg" alt="A pet at Snuggle Pet Salon"></a><a href="gallery.html"><img src="img/colour.jpg" alt="A pet at Snuggle Pet Salon"></a></div>
+</div></section>
 <section style="padding-top:0"><div class="wrap">
   <div class="head"><div><p class="eyebrow">Explore Snuggle</p><h2>Three good places to <em class="u">start</em></h2></div><p>See what a groom involves for your breed, look through recent visitors, or go straight to booking.</p></div>
   <div class="next3">
@@ -302,7 +365,17 @@ textarea{resize:vertical;min-height:72px}
     </div>
   </div>
 </section>
-<section class="band"><div class="wrap"><p class="eyebrow">Because they deserve the best</p><h2>Ready for a fresh, fluffy pet?</h2><p>Send your request in under a minute. The salon confirms your slot and the price on WhatsApp.</p><div class="cta"><a class="btn" href="book.html">Book an appointment</a><a class="btn ghost" href="tel:+919112319116">Call 91123 19116</a></div></div></section>
+<section class="callout"><div class="wrap">
+  <p class="eyebrow">Questions?</p>
+  <a class="num" href="tel:+919112319116">91123 19116</a>
+  <p>Call or message the salon and the team will suggest the right session for your pet.</p>
+  <div class="cta"><a class="btn" href="tel:+919112319116">Call now</a><a class="btn ghost" href="https://wa.me/919112319116" target="_blank" rel="noopener">WhatsApp us</a><a class="btn ghost" href="book.html">Book online</a></div>
+</div></section>
+<section class="info3"><div class="wrap">
+  <div><h3>Working hours</h3><p>10:30 am to 7:30 pm<br>Every day except Thursday</p></div>
+  <div><h3>Find us</h3><p>Shop No 11, Apple Regency, Sinhgad Road, opp. Nanded City, Pune 411068<br><a href="https://maps.app.goo.gl/s1GJKotkAUafaSmy9" target="_blank" rel="noopener">Get directions</a></p></div>
+  <div><h3>Follow along</h3><p>Daily transformations on Instagram<br><a href="https://www.instagram.com/snuggle.pet/" target="_blank" rel="noopener">@snuggle.pet</a></p></div>
+</div></section>
 
 
 <style>
@@ -330,7 +403,7 @@ footer b{font-family:var(--display);font-weight:500;font-size:1.6rem;color:#fff}
 <a class="wa" href="https://wa.me/919112319116" target="_blank" rel="noopener" aria-label="Message Snuggle on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.6-1.2A9 9 0 1 0 12 3zm-3 5h1.200l1 2.400-.8 1a5 5 0 0 0 2.300 2.300l1-.8 2.300 1v1.200c0 .6-.5 1-1 1A7.200 7.200 0 0 1 8 9c0-.6.400-1 1-1z"/></svg></a>
 <nav class="bar" aria-label="Quick actions">
   <a href="index.html"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
-  <a href="#services"><svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8 16L20 4M16 16L4 4"/></svg>Services</a>
+  <a href="index.html#services"><svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8 16L20 4M16 16L4 4"/></svg>Services</a>
   <a class="main" href="book.html"><span><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span>Book</a>
   <a href="gallery.html"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 16l5-5 4 4 3-3 6 6"/></svg>Gallery</a>
   <a href="tel:+919112319116"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2 1.500a11 11 0 0 0 5.500 5.500L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg>Call</a>
@@ -401,6 +474,44 @@ footer .svc{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px 22px;padding-bot
 .wall{columns:4 150px;column-gap:14px}.wall img{width:100%;border-radius:22px;margin-bottom:14px;break-inside:avoid}
 footer .svc b{flex-basis:100%;font:800 .7rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:#8FC5BC}
 @media(max-width:860px){.next3{grid-template-columns:1fr}.next3 a{min-height:300px}}
+/* Landing page blocks */
+.navcall{font-weight:800;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:8px}
+.navcall::before{content:"";width:34px;height:34px;border-radius:50%;background:var(--blush) var(--pawimg) center/16px no-repeat}
+.navend{display:flex;align-items:center;gap:18px}
+#heroH{min-height:3.85em;transition:opacity .45s,transform .45s}#heroH.out{opacity:0;transform:translateY(14px)}
+.hdots{display:flex;gap:8px;margin:18px 0 0}.hdots button{width:34px;height:8px;border-radius:99px;border:0;background:var(--line);padding:0;transition:background .3s,width .3s}.hdots button[aria-pressed=true]{background:var(--ink);width:54px}
+.welc{position:relative;overflow:hidden}
+.welc::before,.welc::after{content:"";position:absolute;width:240px;height:240px;background:var(--pawimg) center/contain no-repeat;opacity:.05;pointer-events:none}
+.welc::before{left:-50px;top:30px;transform:rotate(-24deg)}.welc::after{right:-40px;bottom:10px;transform:rotate(18deg)}
+.welc .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:70px;align-items:center;position:relative}.welc .wrap>*{min-width:0}
+.wimg{position:relative;padding:0 60px 60px 0}.wimg img{object-fit:cover;width:100%}
+.wimg .a{aspect-ratio:1/1;border-radius:58% 42% 55% 45%/48% 56% 44% 52%;border:10px solid #fff;box-shadow:0 0 0 4px var(--pink),0 40px 70px -40px rgba(23,71,75,.6)}
+.wimg .b{position:absolute;right:0;bottom:0;width:46%;aspect-ratio:1/1;border-radius:50%;border:8px solid #fff;box-shadow:0 0 0 4px #9AD9CE,0 30px 50px -30px rgba(23,71,75,.6)}
+.welc p.t{color:var(--muted);margin:18px 0 20px;max-width:34rem}
+.ticks{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:10px}
+.ticks li{position:relative;padding-left:44px;font-weight:700;min-height:32px;display:flex;align-items:center}
+.ticks li::before{content:"";position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--sage) var(--ic3) center/16px no-repeat}
+.ticks li:nth-child(2)::before{background-color:var(--blush);background-image:var(--ic2)}.ticks li:nth-child(3)::before{background-image:var(--ic1)}
+.sig{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.sig a{text-decoration:none;text-align:center;background:#fff;border:2px solid var(--line);border-radius:36px;padding:34px 26px 30px;transition:transform .3s,box-shadow .3s}
+.sig a:hover{transform:translateY(-8px);box-shadow:0 34px 50px -30px rgba(23,71,75,.55)}
+.sig img{width:170px;height:170px;border-radius:50%;object-fit:cover;margin:0 auto 18px;border:8px solid var(--blush);transition:transform .5s}.sig a:nth-child(2) img{border-color:var(--sage)}.sig a:nth-child(3) img{border-color:#FFF3C9}
+.sig a:hover img{transform:rotate(-6deg) scale(1.06)}
+.sig h3{font-size:2.1rem;margin-bottom:8px}.sig p{color:var(--muted);font-size:.95rem}.sig span{display:inline-block;margin-top:14px;font-weight:800;font-size:.86rem;border-bottom:3px solid var(--pink)}.sig span::after{content:" →"}
+.cnt{background:radial-gradient(60% 120% at 10% 0%,#2A7374 0%,transparent 60%),radial-gradient(50% 120% at 100% 100%,#235F61 0%,transparent 60%),var(--ink);color:#C9DEDA;padding:64px 0}
+.cnt .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.cnt b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(3.2rem,6vw,5rem);line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.cnt span{font-weight:800;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:#9AD9CE}
+.tour{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.tour a{display:block;border-radius:24px;overflow:hidden;aspect-ratio:1/1}.tour img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.tour a:hover img{transform:scale(1.1) rotate(2deg)}
+.tour a:nth-child(odd){transform:translateY(14px)}
+.callout{text-align:center;background:radial-gradient(50% 80% at 15% 20%,#FBD3DF 0%,transparent 70%),radial-gradient(50% 80% at 85% 80%,#C9ECE5 0%,transparent 70%),#fff;border-top:2px dashed var(--line)}
+.callout .num{display:block;font-family:var(--display);font-size:clamp(3.4rem,9vw,7rem);line-height:1;text-decoration:none;margin:6px 0 14px}
+.callout p{color:var(--muted);max-width:34rem;margin:0 auto 26px}.callout .cta{justify-content:center}
+.info3{background:#fff;border-top:2px dashed var(--line);padding:54px 0}
+.info3 .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}.info3 h3{font-size:1.9rem;margin-bottom:8px}.info3 p{color:var(--muted)}.info3 a{font-weight:700}
+@media(max-width:1100px){.navcall{display:none}}
+@media(max-width:860px){.welc .wrap{grid-template-columns:1fr;gap:34px}.wimg{max-width:400px;padding:0 44px 44px 0}.sig{grid-template-columns:1fr}.cnt .wrap{grid-template-columns:1fr 1fr;gap:34px 12px}.tour{grid-template-columns:repeat(3,1fr)}.tour a:nth-child(odd){transform:none}.info3 .wrap{grid-template-columns:1fr;gap:26px}#heroH{min-height:0}}
 /* Responsive layer */
 body{overflow-x:clip}
 .book .grid>*,.story>*,.why .wrap>*,.scrub .wrap>*,.hero .top>*,.cat>*{min-width:0}
@@ -661,7 +772,7 @@ footer b{font-weight:400;font-size:2rem}
     Array.prototype.forEach.call(document.querySelectorAll('[data-count]'),function(el){var to=+el.getAttribute('data-count'),dec=+(el.getAttribute('data-dec')||0),t0=null;
       function st(t){if(!t0)t0=t;var k=Math.min((t-t0)/1400,1),e=1-Math.pow(1-k,3);el.textContent=(to*e).toFixed(dec);if(k<1)requestAnimationFrame(st)}requestAnimationFrame(st)});
     if(window.IntersectionObserver){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
-      Array.prototype.forEach.call(document.querySelectorAll('.head,.svcgrid a,.panel,.sum,.q,.find .grid>div,.faq details,.help,.exgrid>div,.next3 a,.wall img'),function(el,i){
+      Array.prototype.forEach.call(document.querySelectorAll('.head,.svcgrid a,.sig a,.wimg,.tour a,.info3 .wrap>div,.panel,.sum,.q,.find .grid>div,.faq details,.help,.exgrid>div,.next3 a,.wall img'),function(el,i){
         if(el.getBoundingClientRect().top>innerHeight){el.classList.add('rv');if(el.matches('.sess li'))el.style.transitionDelay=(i%5*90)+'ms';io.observe(el)}})}
   }
   }catch(e){}
@@ -742,6 +853,20 @@ footer b{font-weight:400;font-size:2rem}
     try{navigator.clipboard.writeText(msg).then(function(){b.textContent='Copied'},function(){b.textContent='Copy not available here'})}
     catch(x){b.textContent='Copy not available here'}
   });
+})();
+</script>
+<script>
+(function(){
+  var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var H=document.getElementById('heroH'),D=document.getElementById('hdots').children,i=0,t=null;
+  var S=['Grooming done with patience, and a great deal of <em class="u">care</em>.','A little grooming, a lot of <em class="u">love</em>.','Fresh bath. Fresh trim. Fresh <em class="u">attitude</em>.'];
+  function show(n){i=(n+S.length)%S.length;H.classList.add('out');setTimeout(function(){H.innerHTML=S[i];H.classList.remove('out')},calm?0:420);for(var k=0;k<D.length;k++)D[k].setAttribute('aria-pressed',k===i)}
+  function auto(){clearInterval(t);if(!calm)t=setInterval(function(){show(i+1)},5200)}
+  Array.prototype.forEach.call(D,function(b,k){b.addEventListener('click',function(){show(k);auto()})});auto();
+  var els=document.querySelectorAll('[data-cnt]');
+  if(!calm&&window.IntersectionObserver){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(!x.isIntersecting)return;io.unobserve(x.target);var el=x.target,to=+el.getAttribute('data-cnt'),dec=+(el.getAttribute('data-dec')||0),t0=null;
+    (function st(ts){if(!t0)t0=ts;var k=Math.min((ts-t0)/1500,1),e=1-Math.pow(1-k,3);el.textContent=(to*e).toFixed(dec);if(k<1)requestAnimationFrame(st)})(performance.now())})},{threshold:.4});
+    Array.prototype.forEach.call(els,function(e){io.observe(e)})}
 })();
 </script>
 </body>
