@@ -123,6 +123,60 @@ body footer b{font-size:1.5rem}
 body .days b{font-size:1.35rem}
 body .face b{font-size:3rem}
 </style>
+<style id="premium-system">
+/* The guide's quiet style, applied to the whole site: hairlines, white cards, small-caps labels */
+body .eyebrow{display:flex;align-items:center;gap:12px;font:800 .68rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--teal);background:none;padding:0;border-radius:0;transform:none;margin-bottom:16px}
+body .eyebrow::before{content:"";flex:0 0 28px;height:1.5px;background:var(--rose)}
+body .band .eyebrow,body .callout .eyebrow,body .phero.ctr .eyebrow{justify-content:center}
+body .flow .eyebrow,body .phero.dark .eyebrow,body .sess .eyebrow{background:none;color:#9AD9CE}
+body .head h2::after,body .why h2::after,body .scrub h2::after{display:none}
+body em.u{background-size:100% .15em;padding-bottom:.06em}
+body .btn{border-width:1.5px;font-weight:700}
+body .kin div{font-family:var(--display);font-style:italic;font-weight:400;color:#C9DEDA}body .kin b{font-style:normal;font-weight:500;color:var(--ink)}
+body .stack .note{background:#fff;font-family:var(--display);font-style:italic;font-size:1.05rem;border-radius:10px;padding:12px 18px;transform:translateZ(140px) rotate(-3deg)}
+body .glass{border-radius:12px}body .stack .a{border-radius:18px}body .stack .b{border-radius:14px}
+body .arch span{background:#fff;font:800 .64rem var(--body);letter-spacing:.18em;text-transform:uppercase;line-height:1.5;transform:none;border-radius:8px;padding:10px 14px}
+body .pol figcaption,body .dye .nm,body .tub .won{font-family:var(--display)}
+body .circ figcaption{background:none!important;transform:none!important;font:800 .66rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--teal);margin-top:14px;padding:0;display:block}
+body .items{gap:0 34px;border-top:1px solid var(--line)}
+body .items li:nth-child(n){background:none;border-radius:0;border-bottom:1px solid var(--line);padding:14px 0;grid-template-columns:40px 1fr}
+body .items li:nth-child(n)::before{width:40px;height:40px;background-color:transparent;border:1px solid var(--line);background-size:17px}
+body .svcgrid a,body .sig a,body .col3 article,body .duo article,body .rel a,body .faq details,body .panel{border:1px solid var(--line);border-radius:16px;background:#fff}
+body .why4 div:nth-child(n),body .checks li{border:1px solid var(--line);border-radius:16px;background:#fff}
+body .coat div:nth-child(n){background:#fff;border:1px solid var(--line);border-top:3px solid var(--ink);border-radius:14px}
+body .coat div:nth-child(2){border-top-color:var(--rose)}body .coat div:nth-child(3){border-top-color:#D9B44A}
+body .stairs li:nth-child(n){background:#fff;border:1px solid var(--line);border-bottom:3px solid var(--ink);border-radius:14px 14px 0 0}
+body [data-tilt]::after,body .svcgrid a[data-tilt]::after{border-radius:16px}
+body .next3 a,body .row2 img,body .strip3 img:nth-child(n),body .pp .a,body .tub{border-radius:18px}
+body .tour a,body .wall img,body .cf a,body .pp .b,body .m4 img,body .face{border-radius:14px}
+body .sum,body .help,body .bsum{border-radius:16px}
+body .wimg .a{border-radius:18px;aspect-ratio:4/5;border:0;box-shadow:0 40px 70px -40px rgba(23,71,75,.6)}
+body .wimg .b{border-radius:14px;border:6px solid #fff;box-shadow:0 30px 50px -30px rgba(23,71,75,.6)}
+body .blob img{border-radius:18px;border:0;box-shadow:0 40px 70px -40px rgba(23,71,75,.6)}
+body .circ img,body .circ figure:nth-child(2) img{border:6px solid #fff;box-shadow:0 0 0 1px var(--line),0 30px 50px -30px rgba(23,71,75,.5)}
+body .sig img:nth-child(n),body .sig a:nth-child(n) img{border:0;box-shadow:0 0 0 1px var(--line)}
+body .col3 img:nth-child(n),body .col3 article:nth-child(n) img{border:0;box-shadow:0 0 0 1px var(--line)}
+body .arch img{border:0}
+body .q{border-top:1px solid var(--line)}body .hours td{border-bottom:1px solid var(--line)}
+body .flow li{border-top:1px solid rgba(255,255,255,.25)}
+body .callout,body .band,body .info3{border-top:1px solid var(--line)}
+body .col3 li{border-top:1px solid var(--line)}
+body .tl li::after{border-top:1px solid var(--line)}
+body .tl li:nth-child(n)::before{background:#fff;border:1.5px solid var(--ink);width:44px;height:44px;font-size:1.15rem}
+body .checks li::before,body .ticks li:nth-child(n)::before{background-color:transparent;border:1px solid var(--line)}
+body p.note{background:#fff;border:1px solid var(--line);border-left:3px solid #D9B44A;border-radius:12px}
+body p.note b{font-size:var(--h4);font-weight:500;margin-bottom:4px}
+body .opt span{border-width:1.5px}body .days .opt span{border-radius:10px}
+body input[type=text],body input[type=tel],body textarea{border-width:1.5px;border-radius:10px}
+body .faq summary::after,body .faq details[open] summary::after{background:none;border:1px solid var(--line)}
+body .svcgrid span,body .sig span,body .next3 span,body .more{border-bottom:1.5px solid var(--ink)}
+body .mmenu a.big{border-bottom:1px solid var(--line)}
+body .mmenu .subs{gap:0}body .mmenu .subs a{border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:12px 0}
+body .mmenu .subs a::before{background-color:transparent;border:1px solid var(--line)}
+body .nav .drop{border:1px solid var(--line);border-radius:14px}
+body .welc::before,body .welc::after{opacity:.035}
+@media(max-width:860px){body .tl li::after{border-top:0;border-left:1px solid var(--line)}}
+</style>
 <script src="assets/touchfx.js"></script>
 </body>
 </html>
